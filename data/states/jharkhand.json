@@ -1,0 +1,110 @@
+{
+  "slug": "jharkhand",
+  "name": "Jharkhand",
+  "abbr": "JH",
+  "target_keyword": "traffic challan jharkhand",
+  "portals": [
+    {
+      "label": "NextGen eChallan – Check Pending Challan Status / Pay Challan (confirmed today to carry Jharkhand's own challan records)",
+      "url": "https://echallan.parivahan.nic.in/challan",
+      "scope": "both"
+    },
+    {
+      "label": "NextGen eChallan – E-Challan Payment Services hub (all citizen services)",
+      "url": "https://echallan.parivahan.nic.in/challan/challan-services",
+      "scope": "both"
+    },
+    {
+      "label": "NextGen eChallan – state-wise enforcement dashboard (shows Jharkhand's own challan, disposal and collection figures)",
+      "url": "https://echallan.parivahan.nic.in/echallanreport/",
+      "scope": "check"
+    },
+    {
+      "label": "Jharkhand Transport Department – e-Challan quick-service link (confirmed live today, points straight to NextGen eChallan)",
+      "url": "https://transport.jharkhand.gov.in",
+      "scope": "both"
+    },
+    {
+      "label": "Jharkhand Police / echallan.jhpolice.gov.in (state police portal) – unreachable on every check since 14 September 2026; kept here only because some third-party guides still point to it",
+      "url": "https://jhpolice.gov.in",
+      "scope": "both"
+    },
+    {
+      "label": "NextGen eChallan – Grievance Entry Form (wrong / disputed challan)",
+      "url": "https://echallan.parivahan.nic.in/grievance",
+      "scope": "check"
+    }
+  ],
+  "check_steps": [
+    "Jharkhand's own state police portal has no working e-challan site today: jhpolice.gov.in and echallan.jhpolice.gov.in both fail to connect, consistent with an outage first observed on 14 September 2026 and still present on today's check (30 November 2026). Use the national NextGen eChallan portal instead — Jharkhand's own Transport Department site (transport.jharkhand.gov.in), which loaded in full today, itself links its \"e-Challan\" quick-service tile straight to this NextGen portal, not to jhpolice.gov.in.",
+    "Go to https://echallan.parivahan.nic.in/challan/challan-services and open the \"Check Pending Challan Status\" tile. A direct check of the portal's own state-wise dashboard today (echallanreport, filtered to Jharkhand) confirms Jharkhand is one of its implemented states, with Jharkhand's own live totals showing (0.38 crore total challans, ₹518.56 crore total challan amount, ₹373.87 crore pending, 27.9% collection rate) — so this portal genuinely holds Jharkhand's records, not just a generic form.",
+    "On the \"CHECK PENDING CHALLAN STATUS\" screen pick one of three tabs: \"Challan Number\", \"Vehicle Number\" or \"DL Number\".",
+    "\"Challan Number\" needs only the challan number. \"Vehicle Number\" needs the vehicle number plus its Registration Date (DD/MM/YYYY). \"DL Number\" needs the DL number plus Date of Birth.",
+    "Type the code shown in the captcha box (use the refresh icon or audio option if unclear), then click \"GET DETAILS\".",
+    "Read the result rows: Violator Name, DL/RC Number, Challan No, Transaction ID, State (JH), Department, Challan Date, Amount, Status and Payment Source.",
+    "If a challan does not show up on the e-challan portal at all, it may have gone to a Lok Adalat settlement camp or a physical court rather than an online Virtual Court — Jharkhand is not listed on vcourts.gov.in's own department dropdown as of this check (checked today: the page loaded, but neither \"Jharkhand(Traffic Department)\" nor \"Jharkhand(Transport Department)\" appears among its roughly 30 state/department entries), so do not expect to find a Jharkhand challan there."
+  ],
+  "pay_steps": [
+    "From https://echallan.parivahan.nic.in/challan/challan-services click the \"Pay Challan\" tile — the same three-tab search screen (Challan Number / Vehicle Number / DL Number) opens, headed \"PAY CHALLAN\".",
+    "Enter your identifier plus whichever second field the tab demands, fill the captcha box and click \"GET DETAILS\".",
+    "Check the offence description and the compounding amount shown against the challan before paying — no challan discount or settlement scheme is in force in Jharkhand as of this check (see /challan-discount/ for the current, separately-sourced status of every state), so pay the full amount shown.",
+    "Select the pending challan and proceed to the integrated payment gateway to pay online (card, net banking or UPI).",
+    "Download and save the payment receipt immediately once the payment confirms.",
+    "If a payment was deducted but the challan still shows pending, do not pay again — use NextGen's \"Check Pending Transaction\" service first, then file a grievance at https://echallan.parivahan.nic.in/grievance if it stays unresolved.",
+    "Offences the Motor Vehicles Act does not allow to be compounded online (for example drunken driving under section 185) cannot be paid this way and must go through a court or a Lok Adalat sitting instead."
+  ],
+  "sms_app_methods": [
+    "mParivahan — the official MoRTH/NIC citizen app (confirmed live today via parivahan.gov.in's own \"Other Products & Services\" listing, which links mparivahan.parivahan.gov.in and the Google Play package com.nic.mparivahan under developer \"National Informatics Centre\", now titled \"NextGen mParivahan\"), which carries challan history linked to a vehicle's RC/DL and links through to online payment.",
+    "No Jharkhand-specific SMS short code or state challan-enquiry SMS service could be confirmed on any official Jharkhand government page as of 30 November 2026 — jhpolice.gov.in, the page that would normally publish one, has been unreachable throughout this outage. Treat any SMS number or email (such as echallan-support@jhpolice.gov.in, quoted on third-party sites) as unverified until jhpolice.gov.in is reachable again."
+  ],
+  "court_challan_process": "Jharkhand does not appear on the national Virtual Courts (vcourts.gov.in) department dropdown as of this check — neither a \"Jharkhand(Traffic Department)\" nor a \"Jharkhand(Transport Department)\" listing exists among its roughly 30 state/department entries, unlike Delhi, Gujarat, Karnataka and most other NextGen states. So a Jharkhand traffic challan that has gone to court is not something you can search or pay online the way you could in those states. Instead, Jharkhand settles many compoundable traffic challans through periodic National Lok Adalat sittings: DSLSA's own notification pattern for the next national sitting sets 12 December 2026 as the date nationally, and Jharkhand's District Legal Services Authorities typically run parallel sittings on the same national dates alongside the regular courts — confirm the local venue and date with your own district's Legal Services Authority rather than assuming the Delhi dates apply. No state-specific discount scheme is currently running in Jharkhand on top of the normal Lok Adalat process — check /challan-discount/ for the current, separately-sourced status before expecting one. Offences the Motor Vehicles Act does not allow to be compounded (drunken driving under section 185 is the clear example) cannot be settled this way and must go before the concerned Judicial Magistrate in person. This is general information, not legal advice. For your specific case, consult an advocate.",
+  "payment_methods": [
+    "Online on the NextGen eChallan portal (echallan.parivahan.nic.in) through its integrated payment gateway — the only working online route for Jharkhand challans confirmed today",
+    "Online through the mParivahan app, the official MoRTH/NIC citizen app that carries challan history and payment",
+    "In person at a National Lok Adalat sitting run by the Jharkhand State Legal Services Authority, for eligible compoundable challans",
+    "In person, before the issuing traffic police unit, RTO or a Judicial Magistrate's court, for offences the Motor Vehicles Act does not allow to be compounded online"
+  ],
+  "contacts": [
+    {
+      "label": "National police / traffic emergency helpline",
+      "value": "112"
+    }
+  ],
+  "quirks": [
+    "Jharkhand's own state police portals — jhpolice.gov.in and echallan.jhpolice.gov.in — have both been unreachable on every check made since this outage was first observed on 14 September 2026, now over 11 weeks, and remain down as of today (30 November 2026: connection timeouts on both hosts). This is part of a wider outage that also took down the legacy national echallan.parivahan.gov.in portal; it has not affected the newer NextGen eChallan portal (echallan.parivahan.nic.in), which loaded successfully today and is the one that actually works for a Jharkhand vehicle right now.",
+    "Jharkhand's own Transport Department site, transport.jharkhand.gov.in, is reachable today and its \"e-Challan\" quick-service tile itself links straight to the NextGen eChallan portal rather than to jhpolice.gov.in — independent confirmation from an official Jharkhand government source that NextGen, not the down state police site, is the right place to check or pay a Jharkhand challan right now.",
+    "Jharkhand is confirmed as a live state on the NextGen eChallan portal's own public enforcement dashboard (echallan.parivahan.nic.in/echallanreport/), checked today by filtering the dashboard's State selector to \"Jharkhand\": it returns real, non-zero figures (0.38 crore total challans, ₹518.56 crore total challan amount, ₹373.87 crore pending, 21.9% disposal rate, 27.9% collection rate) rather than an empty result — direct evidence the portal actually holds Jharkhand's own enforcement data, not just a name in a list. The same dashboard's state-wise pendency table also shows Jharkhand with a 78.1% pending-challan rate, among the highest of any state it lists.",
+    "Jharkhand has no listing at all on vcourts.gov.in's Virtual Courts department dropdown (checked today), unlike most other NextGen-migrated states. Do not expect to find or pay a Jharkhand court-referred challan there — Jharkhand channels court-stage traffic cases through physical courts and periodic Lok Adalat sittings instead.",
+    "No Jharkhand-specific traffic fine schedule could be found published and readable on any official .gov.in domain as of this check (transport.jharkhand.gov.in lists an \"MV Act fee revision\" PDF and an \"MV Act Fine and Offence\" press release among its documents, but their contents could not be independently read today). Treat the central Motor Vehicles Act amounts as the applicable figures unless your own e-challan states otherwise, and confirm the exact payable amount on the e-challan itself before paying.",
+    "No challan discount, amnesty or one-time settlement scheme is in force in Jharkhand as of this check — unlike Bihar and Kerala, which are currently running their own schemes. See /challan-discount/ for the current, officially sourced status of every state before expecting one."
+  ],
+  "faqs": [
+    {
+      "q": "Which website actually works to check or pay a Jharkhand e-challan right now?",
+      "a": "The NextGen eChallan portal at echallan.parivahan.nic.in/challan. Jharkhand's own state police portals (jhpolice.gov.in, echallan.jhpolice.gov.in) have been unreachable since 14 September 2026, but NextGen loaded successfully today, and its own dashboard confirms it holds Jharkhand's real enforcement data."
+    },
+    {
+      "q": "Why can't I find my Jharkhand challan on vcourts.gov.in the way I can for some other states?",
+      "a": "Because Jharkhand is not one of the states listed on the Virtual Courts department dropdown — checked today, its roughly 30 entries cover states like Delhi, Gujarat and Karnataka but include no Jharkhand(Traffic Department) or Jharkhand(Transport Department) option. A Jharkhand court-stage challan has to be handled through a physical court or a Lok Adalat sitting instead."
+    },
+    {
+      "q": "Is there a discount on pending Jharkhand traffic challans?",
+      "a": "No. As of this check, no challan discount, amnesty or one-time settlement scheme is running in Jharkhand, unlike Bihar's and Kerala's current schemes. See /challan-discount/ for the current, officially sourced status before expecting a discount, and pay the full amount shown on your challan."
+    },
+    {
+      "q": "Can I still use jhpolice.gov.in or echallan.jhpolice.gov.in to check or pay my Jharkhand challan?",
+      "a": "Not today. Both have been unreachable on every check since 14 September 2026 (now over 11 weeks). Jharkhand's own Transport Department site now links its e-Challan service straight to the NextGen eChallan portal instead — use echallan.parivahan.nic.in until the state police site recovers."
+    }
+  ],
+  "fine_overrides": {},
+  "sources": [
+    "https://echallan.parivahan.nic.in/challan",
+    "https://echallan.parivahan.nic.in/challan/challan-services",
+    "https://echallan.parivahan.nic.in/grievance",
+    "https://echallan.parivahan.nic.in/echallanreport/",
+    "https://transport.jharkhand.gov.in",
+    "https://vcourts.gov.in/virtualcourt/",
+    "https://parivahan.gov.in/"
+  ],
+  "last_verified": "2026-11-30"
+}
