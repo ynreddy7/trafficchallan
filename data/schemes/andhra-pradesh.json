@@ -2,11 +2,11 @@
   "slug": "andhra-pradesh",
   "state_name": "Andhra Pradesh",
   "status": "none",
-  "note": "No challan discount or settlement scheme is in force in Andhra Pradesh — reconfirmed on 1 November 2026 against the Andhra Pradesh Transport Department's site (aptransport.org, which loaded in full today, with a Penalties section covering only Prosecution and Compounding, no discount/amnesty scheme) and a current press search, neither of which shows any new scheme announced. The central e-challan portal (echallan.parivahan.gov.in) returned HTTP 503 Service Unavailable when tried today, the same as prior cycles. Discounts here come only through National Lok Adalat sittings, where the bench decides each case individually. Check and pay challans at the full amount on the official e-challan portal.",
+  "note": "No challan discount or settlement scheme is in force in Andhra Pradesh — reconfirmed on 1 November 2026 against the Andhra Pradesh Transport Department's site (aptransport.org, which loaded in full today, with a Penalties section covering only Prosecution and Compounding, no discount/amnesty scheme) and a current press search, neither of which shows any new scheme announced. The central e-challan portal (echallan.parivahan.gov.in) returned HTTP 503 Service Unavailable when tried today, the same as prior cycles. Discounts here come only through National Lok Adalat sittings, where the bench decides each case individually. Check and pay challans at the full amount on the official e-challan portal. Re-checked 1 December 2026: aptransport.org still loaded, Penalties section still covers only Prosecution and Compounding with no scheme notice; echallan.parivahan.gov.in again returned HTTP 503. No new scheme found. Facts unchanged.",
   "history": [],
   "sources": [
     "https://echallan.parivahan.gov.in/index/accused-challan",
     "https://aptransport.org/"
   ],
-  "last_verified": "2026-11-01"
+  "last_verified": "2026-12-01"
 }

@@ -83,7 +83,8 @@
     "Searching \"e challan cg\" or \"cg echallan\" can surface echallan.cg.nic.in / cg.nic.in/eChallan — this is Chhattisgarh's general government-receipts (e-GRAS-style) payment system for state dues such as sales tax, excise duty and land revenue, documented in the state's own Treasury Manual. It is NOT the vehicle traffic-challan portal; do not try to pay a traffic fine there.",
     "No Chhattisgarh-specific traffic fine schedule could be found published on any official .gov.in domain as of this check (cgpolice.gov.in itself failed to load today, and cgtransport.gov.in carries no offence/penalty table). Treat the central Motor Vehicles (Amendment) Act, 2019 amounts as the applicable figures unless your own e-challan states otherwise, and confirm the exact payable amount on the e-challan itself before paying.",
     "The NextGen eChallan pages render almost entirely in client-side JavaScript — a plain fetch of the page returns only its title, the same behaviour already documented for other NextGen-migrated states on this site (Haryana, Gujarat, Jammu & Kashmir). The search fields and results described above come from those states' own on-portal documentation, since the shared NextGen infrastructure is identical across states; only the state code and department routing differ.",
-    "Chhattisgarh has two separate entries on the Virtual Courts dropdown — \"Chhattisgarh(Traffic Department)\" and \"Chhattisgarh(Transport Department)\" — rather than a single combined listing. Picking the wrong one will not find a challan issued by the other department."
+    "Chhattisgarh has two separate entries on the Virtual Courts dropdown — \"Chhattisgarh(Traffic Department)\" and \"Chhattisgarh(Transport Department)\" — rather than a single combined listing. Picking the wrong one will not find a challan issued by the other department.",
+    "Monthly re-verification on 01-Dec-2026: cgtransport.gov.in reloaded fine and is unchanged — it still links e-challan payment to the legacy echallan.parivahan.gov.in page and still carries no offence/penalty fine schedule of its own, consistent with fine_overrides staying empty for this state. vcourts.gov.in's department dropdown, read in full today, still lists both \"Chhattisgarh(Traffic Department)\" and \"Chhattisgarh(Transport Department)\" as separate entries. chhattisgarh.nalsa.gov.in reloaded (after one flaky 503 attempt) and is unchanged in substance — its footer now shows 'Last Updated: November 30, 2026' but its news list still shows the National Lok Adalat of 12.09.2026 as the latest entry, with no CG-specific page yet for the 12-12-2026 national sitting, same as last cycle. echallan.parivahan.gov.in again returned HTTP 503 on both attempts, the same recurring pattern already documented above. Since the claims this page actually makes (which portal to use, the two Virtual Court departments, no state fine schedule) were reconfirmed today, last_verified is bumped to 2026-12-01."
   ],
   "faqs": [
     {
@@ -120,5 +121,5 @@
     "https://chhattisgarh.nalsa.gov.in/national-lok-adalat-14th-march-2026/",
     "https://dslsa.org/notification-regarding-national-lok-adalat-to-be-held-on-12-12-2026/"
   ],
-  "last_verified": "2026-11-23"
+  "last_verified": "2026-12-01"
 }

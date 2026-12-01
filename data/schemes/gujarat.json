@@ -2,10 +2,10 @@
   "slug": "gujarat",
   "state_name": "Gujarat",
   "status": "none",
-  "note": "No challan discount or settlement scheme is in force in Gujarat — reconfirmed on 1 November 2026 via a current press search, which again shows no Gujarat-specific traffic challan discount or settlement scheme announced. The central e-challan portal (echallan.parivahan.gov.in) returned HTTP 503 Service Unavailable when tried today, and this file carries no official Gujarat RTO/transport site to try, so this cycle's check again rests on the press search alone and should be re-checked against an official Gujarat site next cycle. Discounts here come only through National Lok Adalat sittings, where the bench decides each case individually. Check and pay challans at the full amount on the official e-challan portal.",
+  "note": "No challan discount or settlement scheme is in force in Gujarat — reconfirmed on 1 November 2026 via a current press search, which again shows no Gujarat-specific traffic challan discount or settlement scheme announced. The central e-challan portal (echallan.parivahan.gov.in) returned HTTP 503 Service Unavailable when tried today, and this file carries no official Gujarat RTO/transport site to try, so this cycle's check again rests on the press search alone and should be re-checked against an official Gujarat site next cycle. Discounts here come only through National Lok Adalat sittings, where the bench decides each case individually. Check and pay challans at the full amount on the official e-challan portal. Re-checked 1 December 2026: echallan.parivahan.gov.in again returned HTTP 503; a fresh press search found Gujarat enforcement news (Next Generation Challan System rollout, licence-suspension rules for repeat offenders) but no discount/amnesty scheme. This cycle still found no official Gujarat RTO/transport site to add as a source. Facts unchanged.",
   "history": [],
   "sources": [
     "https://echallan.parivahan.gov.in/index/accused-challan"
   ],
-  "last_verified": "2026-11-01"
+  "last_verified": "2026-12-01"
 }
