@@ -1,0 +1,116 @@
+{
+  "slug": "assam",
+  "name": "Assam",
+  "abbr": "AS",
+  "target_keyword": "traffic challan assam",
+  "portals": [
+    {
+      "label": "NextGen eChallan – Check Pending Challan Status / Pay Challan (confirmed today to carry Assam's own challan records)",
+      "url": "https://echallan.parivahan.nic.in/challan",
+      "scope": "both"
+    },
+    {
+      "label": "NextGen eChallan – E-Challan Payment Services hub (all citizen services)",
+      "url": "https://echallan.parivahan.nic.in/challan/challan-services",
+      "scope": "both"
+    },
+    {
+      "label": "NextGen eChallan – state-wise enforcement dashboard (shows Assam's own challan, disposal and collection figures)",
+      "url": "https://echallan.parivahan.nic.in/echallanreport/",
+      "scope": "check"
+    },
+    {
+      "label": "Virtual Courts (eCommittee, Supreme Court of India) – Assam(Traffic Department) / Assam(Transport Department) for court-stage challans",
+      "url": "https://vcourts.gov.in/virtualcourt/",
+      "scope": "both"
+    },
+    {
+      "label": "Assam Transport Department – confirmed live today, no direct challan tool but carries official challan notices",
+      "url": "https://transport.assam.gov.in",
+      "scope": "check"
+    },
+    {
+      "label": "Assam State Transport (e-GRAS) – unreachable on today's check",
+      "url": "https://assamegras.gov.in",
+      "scope": "both"
+    },
+    {
+      "label": "NextGen eChallan – Grievance Entry Form (wrong / disputed challan)",
+      "url": "https://echallan.parivahan.nic.in/grievance",
+      "scope": "check"
+    }
+  ],
+  "check_steps": [
+    "Assam has two official routes, and which one to use depends on whether your challan is still with the traffic police or has already gone to court. Assam's own transactional portal, assamegras.gov.in, failed to connect on today's check, and assampolice.gov.in failed to connect as well, consistent with a wider outage affecting several state transport/police sites since 14 September 2026 — so use the two national portals below instead.",
+    "For a challan NOT yet sent to court: go to https://echallan.parivahan.nic.in/challan/challan-services and open the \"Check Pending Challan Status\" tile. A direct check of the portal's own state-wise enforcement dashboard today (echallanreport, filtered to Assam) confirms Assam is a live state on it, with Assam's own current totals showing (0.60 crore total challans, 0.40 crore pending, ₹881.71 crore pending amount, 66.3% pending rate) — so this portal genuinely holds Assam's records, not just a generic form.",
+    "On the \"CHECK PENDING CHALLAN STATUS\" screen pick one of three tabs: \"Challan Number\", \"Vehicle Number\" or \"DL Number\", fill in the identifier plus the captcha shown, and click \"GET DETAILS\" (confirmed live on today's check).",
+    "For a challan that HAS gone to court: go to https://vcourts.gov.in/virtualcourt/ and open the \"Select Department\" dropdown. Unlike several neighbouring states, Assam has two listed entries — \"Assam(Traffic Department)\" and \"Assam(Transport Department)\" — confirmed present on today's check. Pick the one matching your challan and click \"Proceed Now\".",
+    "The Assam Virtual Court search screen (confirmed live today) offers four tabs: \"Mobile Number\", \"CNR Number\", \"Party Name\" and \"Challan/ Vehicle No.\" — pick whichever identifier you have, fill the captcha and submit.",
+    "Assam's own Transport Department site (transport.assam.gov.in, reachable today) carries a \"Notification Regarding unpaid Challans\" notice (dated 16 November 2026) but no online check/pay tool of its own; its \"Online Services\" link points to the national parivahan.gov.in portal, which failed to load on today's check — use the two routes above instead."
+  ],
+  "pay_steps": [
+    "From https://echallan.parivahan.nic.in/challan/challan-services click the \"Pay Challan\" tile — the same three-tab search screen (Challan Number / Vehicle Number / DL Number) opens, headed \"PAY CHALLAN\".",
+    "Enter your identifier plus whichever second field the tab demands, fill the captcha box and click \"GET DETAILS\".",
+    "Check the offence description and amount shown before paying — no challan discount or settlement scheme is in force in Assam as of this check (see /challan-discount/ for the current, separately-sourced status of every state), so pay the full amount shown.",
+    "Select the pending challan and proceed to the integrated payment gateway to pay online (card, net banking or UPI).",
+    "Download and save the payment receipt immediately once the payment confirms.",
+    "If a challan has already gone to court, pay instead through https://vcourts.gov.in/virtualcourt/ by selecting \"Assam(Traffic Department)\" or \"Assam(Transport Department)\", searching the case, and paying online — the page states that payments run through APIs shared by the High Courts and state finance departments, and that refunds and cancellations follow the rules of the respective High Court.",
+    "If a payment was deducted but the challan still shows pending on NextGen, do not pay again — use its \"Check Pending Transaction\" service first, then file a grievance at https://echallan.parivahan.nic.in/grievance if it stays unresolved.",
+    "Offences the Motor Vehicles Act does not allow to be compounded online (for example drunken driving under section 185) cannot be paid through either online route and must go through a court appearance instead."
+  ],
+  "sms_app_methods": [
+    "mParivahan — the official MoRTH/NIC citizen app (confirmed live today at mparivahan.parivahan.gov.in, Play Store package com.nic.mparivahan under developer \"National Informatics Centre\"), which carries challan history linked to a vehicle's RC/DL and links through to online payment.",
+    "No Assam-specific SMS short code or state challan-enquiry SMS service could be confirmed on any official Assam government page as of this check — assampolice.gov.in, the page that would normally publish one, failed to connect today. Treat any SMS number quoted on third-party sites as unverified."
+  ],
+  "court_challan_process": "Unlike several neighbouring states, Assam traffic challans sent to court can be handled online: on https://vcourts.gov.in/virtualcourt/ the \"Select Department\" dropdown carries two Assam entries — \"Assam(Traffic Department)\" and \"Assam(Transport Department)\" — both confirmed present on today's check. Selecting either and clicking \"Proceed Now\" opens a search screen with four tabs — Mobile Number, CNR Number, Party Name and Challan/Vehicle No. — each protected by a captcha, confirmed live on today's check. The Virtual Courts site states that payments run through APIs shared by the High Courts and state finance departments, and that for payment problems a user should contact the relevant Subordinate Court, High Court, or the state's Finance and Treasury Department, with refunds and cancellations following the rules of the respective High Court. No Assam-specific compounding notification (which offences the traffic police may settle on the spot versus which must go to court) could be found published and readable on any official Assam government page as of this check — transport.assam.gov.in loaded in full today but carries no such notification among its visible documents, and assampolice.gov.in, which would normally publish one, failed to connect. Treat drunken driving under section 185 of the Motor Vehicles Act as the clear example of an offence that cannot be compounded and must go before a Judicial Magistrate in person; for any other offence, confirm on your own challan or summons whether it has been sent to court. Long-pending compoundable challans are also cleared through periodic National Lok Adalat sittings — the next national sitting is scheduled for 12 December 2026 (DSLSA Ref. No. 12/DSLSA/ADRW/NLAs/2026/13439, dated 3 November 2026 — Delhi's own dates; confirm your local Assam State Legal Services Authority sitting date separately, as district sittings can differ from Delhi's). This is general information, not legal advice. For your specific case, consult an advocate.",
+  "payment_methods": [
+    "Online on the NextGen eChallan portal (echallan.parivahan.nic.in) through its integrated payment gateway, for challans not yet sent to court",
+    "Online through the Virtual Courts portal (vcourts.gov.in), via the Assam(Traffic Department) or Assam(Transport Department) search, for challans already sent to court",
+    "Online through the mParivahan app, the official MoRTH/NIC citizen app that carries challan history and payment",
+    "In person, before the issuing traffic police unit, an RTO, or a Judicial Magistrate's court, for offences the Motor Vehicles Act does not allow to be compounded online"
+  ],
+  "contacts": [
+    {
+      "label": "National police / traffic emergency helpline",
+      "value": "112"
+    }
+  ],
+  "quirks": [
+    "Assam's own transactional portal, assamegras.gov.in, and the state police site, assampolice.gov.in, both failed to connect on today's check — part of a wider outage affecting several state transport/police sites since 14 September 2026. This has not affected the national NextGen eChallan portal (echallan.parivahan.nic.in) or the Virtual Courts portal (vcourts.gov.in), both of which loaded successfully today and together cover both pre-court and court-stage Assam challans.",
+    "Assam is confirmed as a live state on the NextGen eChallan portal's own public enforcement dashboard (echallan.parivahan.nic.in/echallanreport/), checked today via its state-wise pendency table: Assam shows 0.60 crore total challans, 0.40 crore pending, ₹881.71 crore pending amount and a 66.3% pending rate — real, non-zero figures, not an empty result.",
+    "Unlike Bihar and Jharkhand, Assam DOES appear on vcourts.gov.in's Virtual Courts department dropdown, with two entries (Traffic Department and Transport Department) confirmed present today — so an Assam challan that has reached court can be searched and paid online there, not only settled through a physical court or a Lok Adalat sitting.",
+    "No Assam-specific traffic fine schedule or compounding notification could be found published and readable on any official .gov.in domain as of this check (assampolice.gov.in, which would normally publish one, failed to connect today). Treat the central Motor Vehicles Act amounts as the applicable figures unless your own e-challan or court notice states otherwise.",
+    "No challan discount, amnesty or one-time settlement scheme is in force in Assam as of this check — unlike Bihar and Kerala, which are currently running their own schemes. See /challan-discount/ for the current, officially sourced status of every state before expecting one.",
+    "Assam's Transport Department site (transport.assam.gov.in) carries a \"Notification Regarding unpaid Challans\" dated 16 November 2026, but the page gives no deadline, amount or portal link in its visible text, and its own \"Online Services\" link to parivahan.gov.in failed to load today — treat that notice as a signal to check your own challan on NextGen or Virtual Courts rather than a source for any figure."
+  ],
+  "faqs": [
+    {
+      "q": "Which website actually works to check or pay an Assam e-challan right now?",
+      "a": "It depends on the challan's stage. For one not yet sent to court, use the NextGen eChallan portal at echallan.parivahan.nic.in/challan — confirmed live today, and its own dashboard shows Assam's real enforcement figures. For one already sent to court, use vcourts.gov.in/virtualcourt/ and select \"Assam(Traffic Department)\" or \"Assam(Transport Department)\". Assam's own assamegras.gov.in and assampolice.gov.in both failed to connect on today's check."
+    },
+    {
+      "q": "Can I check or pay an Assam court-referred traffic challan online?",
+      "a": "Yes — unlike some other states, Assam is listed on the national Virtual Courts portal (vcourts.gov.in/virtualcourt/) under two entries, \"Assam(Traffic Department)\" and \"Assam(Transport Department)\", confirmed present today. Search by Mobile Number, CNR Number, Party Name or Challan/Vehicle No., then pay online through the integrated payment flow."
+    },
+    {
+      "q": "Is there a discount on pending Assam traffic challans?",
+      "a": "No. As of this check, no challan discount, amnesty or one-time settlement scheme is running in Assam, unlike Bihar's and Kerala's current schemes. See /challan-discount/ for the current, officially sourced status before expecting a discount, and pay the full amount shown on your challan."
+    },
+    {
+      "q": "Can I still use assamegras.gov.in or assampolice.gov.in to check or pay my Assam challan?",
+      "a": "Not today — both failed to connect on this check, part of a wider outage affecting several state transport/police sites since 14 September 2026. Use the NextGen eChallan portal for pre-court challans or the Virtual Courts portal for court-referred ones until the state sites recover."
+    }
+  ],
+  "fine_overrides": {},
+  "sources": [
+    "https://echallan.parivahan.nic.in/challan",
+    "https://echallan.parivahan.nic.in/challan/challan-services",
+    "https://echallan.parivahan.nic.in/grievance",
+    "https://echallan.parivahan.nic.in/echallanreport/",
+    "https://vcourts.gov.in/virtualcourt/",
+    "https://transport.assam.gov.in",
+    "https://mparivahan.parivahan.gov.in",
+    "https://dslsa.org/notification-regarding-national-lok-adalat-to-be-held-on-12-12-2026/"
+  ],
+  "last_verified": "2026-12-02"
+}

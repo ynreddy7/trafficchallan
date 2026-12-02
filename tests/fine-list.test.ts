@@ -2,24 +2,31 @@ import { describe, it, expect } from 'vitest';
 import { loadStates, loadOffences, fineListDate } from '../src/lib/data';
 import { hasFineListPage, fineListRows } from '../src/lib/fine-list';
 
-// The 11 states that carry verified fine_overrides today — the ONLY states
+// The 9 states that carry verified fine_overrides today — the ONLY states
 // that get a /fines/{state}/ list page. Telangana (never adopted the 2019 MV
 // Amendment schedule), Madhya Pradesh and Jammu & Kashmir carry no verified
-// state amounts and must never appear here.
+// state amounts and must never appear here. Rajasthan and Tamil Nadu lost
+// their fine_overrides on 2 December 2026: their sole official source for
+// those amounts (transport.rajasthan.gov.in / tnsta.gov.in) had been
+// unreachable for 4-5 consecutive months with no live alternative found,
+// and unverified secondary reports suggested the underlying schedules may
+// have changed in 2026 — see each state's quirks for the re-verification
+// history. They rejoin this list once a live source can confirm current
+// figures (CONTENT_STANDARDS rule 18).
 const EXPECTED_LIST_STATES = [
   'andhra-pradesh', 'delhi', 'gujarat', 'haryana', 'karnataka',
-  'maharashtra', 'odisha', 'rajasthan', 'tamil-nadu', 'uttar-pradesh', 'west-bengal'
+  'maharashtra', 'odisha', 'uttar-pradesh', 'west-bengal'
 ];
 
 describe('hasFineListPage (real repo data — mirrors getStaticPaths in src/pages/fines/[slug].astro)', () => {
-  it('selects exactly the 11 verified-override states', () => {
+  it('selects exactly the 9 verified-override states', () => {
     const slugs = loadStates().filter(hasFineListPage).map((s) => s.slug).sort();
     expect(slugs).toEqual(EXPECTED_LIST_STATES);
   });
 
   it('excludes every state without verified state amounts', () => {
     const slugs = new Set(loadStates().filter(hasFineListPage).map((s) => s.slug));
-    for (const s of ['telangana', 'madhya-pradesh', 'jammu-kashmir']) {
+    for (const s of ['telangana', 'madhya-pradesh', 'jammu-kashmir', 'rajasthan', 'tamil-nadu']) {
       expect(slugs.has(s), `${s} must not get a fine-list page`).toBe(false);
     }
   });

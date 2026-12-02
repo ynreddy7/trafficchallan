@@ -5,7 +5,7 @@ description: >-
   the case, and what is officially confirmed for towing and cameras.
 target_keyword: traffic challan chennai
 state_slug: tamil-nadu
-last_verified: '2026-09-02'
+last_verified: '2026-12-02'
 sources:
   - 'https://echallan.parivahan.nic.in/challan/challan-services'
   - 'https://vcourts.gov.in/virtualcourt/'
