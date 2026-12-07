@@ -1,0 +1,103 @@
+{
+  "slug": "punjab",
+  "name": "Punjab",
+  "abbr": "PB",
+  "target_keyword": "traffic challan punjab",
+  "portals": [
+    {
+      "label": "NextGen eChallan – Check Pending Challan Status / Pay Challan (confirmed today to carry Punjab's own challan records)",
+      "url": "https://echallan.parivahan.nic.in/challan",
+      "scope": "both"
+    },
+    {
+      "label": "NextGen eChallan – E-Challan Payment Services hub (all citizen services)",
+      "url": "https://echallan.parivahan.nic.in/challan/challan-services",
+      "scope": "both"
+    },
+    {
+      "label": "NextGen eChallan – state-wise enforcement dashboard (shows Punjab's own challan, disposal and collection figures)",
+      "url": "https://echallan.parivahan.nic.in/echallanreport/",
+      "scope": "check"
+    },
+    {
+      "label": "Virtual Courts (eCommittee, Supreme Court of India) – Punjab(Traffic Department) for court-stage challans",
+      "url": "https://vcourts.gov.in/virtualcourt/",
+      "scope": "both"
+    },
+    {
+      "label": "NextGen eChallan – Grievance Entry Form (wrong / disputed challan)",
+      "url": "https://echallan.parivahan.nic.in/grievance",
+      "scope": "check"
+    }
+  ],
+  "check_steps": [
+    "Punjab has two official routes, and which one to use depends on whether your challan is still with the traffic police or has already gone to court. Punjab's own transactional portals — punjabpolice.gov.in and ifms.punjab.gov.in/eRct/verify-challan — both returned HTTP 502 on today's check, consistent with a wider outage affecting several state transport/police sites since 14 September 2026 — so use the two national portals below instead.",
+      "For a challan NOT yet sent to court: go to https://echallan.parivahan.nic.in/challan/challan-services and open the \"Check Pending Challan Status\" tile. A direct check of the portal's own state-wise enforcement dashboard today (echallanreport, filtered to Punjab) confirms Punjab is a live state on it, with Punjab's own current totals showing (0.57 crore total challans, 0.34 crore pending, ₹466.79 crore pending amount, 59.4% pending rate) — so this portal genuinely holds Punjab's records, not just a generic form.",
+    "On the \"CHECK PENDING CHALLAN STATUS\" screen pick one of three tabs: \"Challan Number\", \"Vehicle Number\" or \"DL Number\", fill in the identifier plus the captcha shown, and click \"GET DETAILS\" (confirmed live on today's check).",
+    "For a challan that HAS gone to court: go to https://vcourts.gov.in/virtualcourt/ and open the \"Select Department\" dropdown. Punjab has one listed entry — \"Punjab(Traffic Department)\" — confirmed present on today's check. Select it and click \"Proceed Now\".",
+    "The Punjab Virtual Court search screen (confirmed live today) offers four tabs: \"Mobile Number\", \"CNR Number\", \"Party Name\" and \"Challan/ Vehicle No.\" — pick whichever identifier you have, fill the captcha and submit."
+  ],
+  "pay_steps": [
+    "From https://echallan.parivahan.nic.in/challan/challan-services click the \"Pay Challan\" tile — the same three-tab search screen (Challan Number / Vehicle Number / DL Number) opens, headed \"PAY CHALLAN\".",
+    "Enter your identifier plus whichever second field the tab demands, fill the captcha box and click \"GET DETAILS\".",
+    "Check the offence description and amount shown before paying — no challan discount or settlement scheme could be confirmed for Punjab as of this check (see /challan-discount/ for the current, separately-sourced status of every state), so pay the full amount shown.",
+    "Select the pending challan and proceed to the integrated payment gateway to pay online (card, net banking or UPI).",
+    "Download and save the payment receipt immediately once the payment confirms.",
+    "If a challan has already gone to court, pay instead through https://vcourts.gov.in/virtualcourt/ by selecting \"Punjab(Traffic Department)\", searching the case, and paying online — the page states that payments run through APIs shared by the High Courts and state finance departments, and that refunds and cancellations follow the rules of the respective High Court.",
+    "If a payment was deducted but the challan still shows pending on NextGen, do not pay again — use its \"Check Pending Transaction\" service first, then file a grievance at https://echallan.parivahan.nic.in/grievance if it stays unresolved.",
+    "Offences the Motor Vehicles Act does not allow to be compounded online (for example drunken driving under section 185) cannot be paid through either online route and must go through a court appearance instead."
+  ],
+  "sms_app_methods": [
+    "mParivahan — the official MoRTH/NIC citizen app (confirmed live today at mparivahan.parivahan.gov.in, Play Store package com.nic.mparivahan under developer \"National Informatics Centre\"), which carries challan history linked to a vehicle's RC/DL and links through to online payment.",
+    "No Punjab-specific SMS short code or state challan-enquiry SMS service could be confirmed on any official Punjab government page as of this check — punjabpolice.gov.in, the page that would normally publish one, returned HTTP 502 today. Treat any SMS number quoted on third-party sites as unverified."
+  ],
+  "court_challan_process": "Punjab traffic challans sent to court can be handled online: on https://vcourts.gov.in/virtualcourt/ the \"Select Department\" dropdown carries one Punjab entry — \"Punjab(Traffic Department)\" — confirmed present on today's check. Selecting it and clicking \"Proceed Now\" opens a search screen with four tabs — Mobile Number, CNR Number, Party Name and Challan/Vehicle No. — each protected by a captcha, confirmed live on today's check. The Virtual Courts site states that payments run through APIs shared by the High Courts and state finance departments, and that for payment problems a user should contact the relevant Subordinate Court, High Court, or the state's Finance and Treasury Department, with refunds and cancellations following the rules of the respective High Court. No Punjab-specific compounding notification (which offences the traffic police may settle on the spot versus which must go to court) could be found published and readable on any official Punjab government page as of this check — punjabpolice.gov.in, which would normally publish one, returned HTTP 502 today. Treat drunken driving under section 185 of the Motor Vehicles Act as the clear example of an offence that cannot be compounded and must go before a Judicial Magistrate in person; for any other offence, confirm on your own challan or summons whether it has been sent to court. Long-pending compoundable challans are also cleared through periodic National Lok Adalat sittings — the next national sitting is scheduled for 12 December 2026 (DSLSA Ref. No. 12/DSLSA/ADRW/NLAs/2026/13439, dated 3 November 2026 — Delhi's own dates; confirm your local Punjab State Legal Services Authority sitting date separately, as district sittings can differ from Delhi's). This is general information, not legal advice. For your specific case, consult an advocate.",
+  "payment_methods": [
+    "Online on the NextGen eChallan portal (echallan.parivahan.nic.in) through its integrated payment gateway, for challans not yet sent to court",
+    "Online through the Virtual Courts portal (vcourts.gov.in), via the Punjab(Traffic Department) search, for challans already sent to court",
+    "Online through the mParivahan app, the official MoRTH/NIC citizen app that carries challan history and payment",
+    "In person, before the issuing traffic police unit, an RTO, or a Judicial Magistrate's court, for offences the Motor Vehicles Act does not allow to be compounded online"
+  ],
+  "contacts": [
+    {
+      "label": "National police / traffic emergency helpline",
+      "value": "112"
+    }
+  ],
+  "quirks": [
+    "Punjab's own transactional portals, punjabpolice.gov.in and ifms.punjab.gov.in/eRct/verify-challan, both returned HTTP 502 on today's check — part of a wider outage affecting several state transport/police sites since 14 September 2026. This has not affected the national NextGen eChallan portal (echallan.parivahan.nic.in) or the Virtual Courts portal (vcourts.gov.in), both of which loaded successfully today and together cover both pre-court and court-stage Punjab challans.",
+    "Punjab is confirmed as a live state on the NextGen eChallan portal's own public enforcement dashboard (echallan.parivahan.nic.in/echallanreport/), checked today via its state-wise pendency table after filtering to Punjab: 0.57 crore total challans, 0.34 crore pending, ₹466.79 crore pending amount and a 59.4% pending rate — real, non-zero figures, not an empty result.",
+    "Punjab appears on vcourts.gov.in's Virtual Courts department dropdown as \"Punjab(Traffic Department)\", confirmed present today — so a Punjab challan that has reached court can be searched and paid online there, not only settled through a physical court or a Lok Adalat sitting.",
+    "No Punjab-specific traffic fine schedule or compounding notification could be found published and readable on any official .gov.in domain as of this check (punjabpolice.gov.in, which would normally publish one, returned HTTP 502 today). Treat the central Motor Vehicles Act amounts as the applicable figures unless your own e-challan or court notice states otherwise.",
+    "No challan discount, amnesty or one-time settlement scheme could be confirmed for Punjab as of this check — unlike Bihar and Kerala, which are currently running their own schemes. See /challan-discount/ for the current, officially sourced status of every state before expecting one."
+  ],
+  "faqs": [
+    {
+      "q": "Which website actually works to check or pay a Punjab e-challan right now?",
+      "a": "It depends on the challan's stage. For one not yet sent to court, use the NextGen eChallan portal at echallan.parivahan.nic.in/challan — confirmed live today, and its own dashboard shows Punjab's real enforcement figures. For one already sent to court, use vcourts.gov.in/virtualcourt/ and select \"Punjab(Traffic Department)\". Punjab's own punjabpolice.gov.in and ifms.punjab.gov.in both returned HTTP 502 on today's check."
+    },
+    {
+      "q": "Can I check or pay a Punjab court-referred traffic challan online?",
+      "a": "Yes — Punjab is listed on the national Virtual Courts portal (vcourts.gov.in/virtualcourt/) under the entry \"Punjab(Traffic Department)\", confirmed present today. Search by Mobile Number, CNR Number, Party Name or Challan/Vehicle No., then pay online through the integrated payment flow."
+    },
+    {
+      "q": "Is there a discount on pending Punjab traffic challans?",
+      "a": "No scheme could be confirmed as of this check. See /challan-discount/ for the current, officially sourced status of every state before expecting a discount, and pay the full amount shown on your challan unless an official order says otherwise."
+    },
+    {
+      "q": "Can I still use punjabpolice.gov.in or ifms.punjab.gov.in to check or pay my Punjab challan?",
+      "a": "Not today — both returned HTTP 502 on this check, part of a wider outage affecting several state transport/police sites since 14 September 2026. Use the NextGen eChallan portal for pre-court challans or the Virtual Courts portal for court-referred ones until the state sites recover."
+    }
+  ],
+  "fine_overrides": {},
+  "sources": [
+    "https://echallan.parivahan.nic.in/challan",
+    "https://echallan.parivahan.nic.in/challan/challan-services",
+    "https://echallan.parivahan.nic.in/grievance",
+    "https://echallan.parivahan.nic.in/echallanreport/",
+    "https://vcourts.gov.in/virtualcourt/",
+    "https://mparivahan.parivahan.gov.in",
+    "https://dslsa.org/notification-regarding-national-lok-adalat-to-be-held-on-12-12-2026/"
+  ],
+  "last_verified": "2026-12-07"
+}

@@ -16,7 +16,7 @@ sources:
   - 'https://nalsa.gov.in/national-lok-adalat/'
   - 'https://htp.gov.in/wrong_challan.html'
   - 'https://traffic.delhipolice.gov.in/faq'
-  - 'https://mahatrafficechallan.gov.in/MH-Echallan-Grievance'
+  - 'https://mahatrafficechallan.gov.in/'
   - 'https://www.pib.gov.in/PressReleasePage.aspx?PRID=1747285'
   - 'https://pgportal.gov.in/'
   - 'https://indiacode.gov.in/handle/123456789/513335'
