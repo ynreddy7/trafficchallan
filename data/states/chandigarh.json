@@ -1,0 +1,121 @@
+{
+  "slug": "chandigarh",
+  "name": "Chandigarh",
+  "abbr": "CH",
+  "target_keyword": "traffic challan chandigarh",
+  "portals": [
+    {
+      "label": "NextGen eChallan – Check Pending Challan Status / Pay Challan (Chandigarh Police's own citizen portal links its \"Pay Your Traffic Challan\" tile here)",
+      "url": "https://echallan.parivahan.nic.in/challan",
+      "scope": "both"
+    },
+    {
+      "label": "NextGen eChallan – E-Challan Payment Services hub (all citizen services)",
+      "url": "https://echallan.parivahan.nic.in/challan/challan-services",
+      "scope": "both"
+    },
+    {
+      "label": "NextGen eChallan – state-wise enforcement dashboard",
+      "url": "https://echallan.parivahan.nic.in/echallanreport/",
+      "scope": "check"
+    },
+    {
+      "label": "Virtual Courts (eCommittee, Supreme Court of India) – Chandigarh(Traffic Department) for court-stage challans",
+      "url": "https://vcourts.gov.in/virtualcourt/",
+      "scope": "both"
+    },
+    {
+      "label": "NextGen eChallan – Grievance Entry Form (wrong / disputed challan)",
+      "url": "https://echallan.parivahan.nic.in/grievance",
+      "scope": "check"
+    },
+    {
+      "label": "Chandigarh Police citizen portal (confirmed live today; its \"Pay Your Traffic Challan\" tile on the homepage links to the NextGen portal above)",
+      "url": "https://portal.chandigarhpolice.gov.in/public",
+      "scope": "check"
+    }
+  ],
+  "check_steps": [
+    "Chandigarh has two official routes, and which one to use depends on whether your challan is still with the traffic police or has already gone to court. The Union Territory's own citizen portal, portal.chandigarhpolice.gov.in, loaded successfully on today's check and its homepage carries a \"Pay Your Traffic Challan\" tile — confirmed today to link straight through to the NextGen eChallan portal below, so that is the route the police's own site itself points to. The standalone chandigarhtrafficpolice.gov.in site (and its www. variant) both failed to connect on today's check, consistent with a wider outage affecting several state transport/police sites since 14 September 2026.",
+    "For a challan NOT yet sent to court: go to https://echallan.parivahan.nic.in/challan/challan-services and open the \"Check Pending Challan Status\" tile — the same tile the Chandigarh Police homepage itself links to.",
+    "On the \"CHECK PENDING CHALLAN STATUS\" screen pick one of three tabs: \"Challan Number\", \"Vehicle Number\" or \"DL Number\", fill in the identifier plus the captcha shown, and click \"GET DETAILS\" (confirmed live on today's check).",
+    "For a challan that HAS gone to court: go to https://vcourts.gov.in/virtualcourt/ and open the \"Select Department\" dropdown. Chandigarh has one listed entry — \"Chandigarh(Traffic Department)\" — confirmed present on today's check. Select it and click \"Proceed Now\".",
+    "The Chandigarh Virtual Court search screen (confirmed live today, same four tabs offered to every listed department) offers \"Mobile Number\", \"CNR Number\", \"Party Name\" and \"Challan/Vehicle No.\" tabs — pick whichever identifier you have, fill the captcha and submit."
+  ],
+  "pay_steps": [
+    "From https://echallan.parivahan.nic.in/challan/challan-services click the \"Pay Challan\" tile — the same three-tab search screen (Challan Number / Vehicle Number / DL Number) opens, headed \"PAY CHALLAN\". This is also the tile the Chandigarh Police portal's own homepage links to as \"Pay Your Traffic Challan\".",
+    "Enter your identifier plus whichever second field the tab demands, fill the captcha box and click \"GET DETAILS\".",
+    "Check the offence description and amount shown before paying — no challan discount or settlement scheme could be confirmed for Chandigarh as of this check (see /challan-discount/ for the current, separately-sourced status of every state), so pay the full amount shown.",
+    "Select the pending challan and proceed to the integrated payment gateway to pay online (card, net banking or UPI).",
+    "Download and save the payment receipt immediately once the payment confirms.",
+    "If a challan has already gone to court, pay instead through https://vcourts.gov.in/virtualcourt/ by selecting \"Chandigarh(Traffic Department)\", searching the case, and paying online — the page states that payments run through APIs shared by the High Courts and state finance departments, and that refunds and cancellations follow the rules of the respective High Court.",
+    "If a payment was deducted but the challan still shows pending on NextGen, do not pay again — use its \"Check Pending Transaction\" service first, then file a grievance at https://echallan.parivahan.nic.in/grievance if it stays unresolved.",
+    "Offences the Motor Vehicles Act does not allow to be compounded online (for example drunken driving under section 185) cannot be paid through either online route and must go through a court appearance instead.",
+    "If your vehicle was moved overnight for safety (not for a parking violation) rather than challaned, Chandigarh Police's own Late Night Towing Facility page states the Police Control Room — reachable on 112, 0172-2749194 or 0172-2744100 — relocates a disabled, unattended vehicle to a nearby mechanic's shop, the owner's residence, or a police station/post, operating 11:00 PM to 06:00 AM; this is a breakdown-safety service, not a traffic-challan-linked towing/impoundment process, and no official page describing a camera-enforcement towing or impound-yard process specific to Chandigarh traffic challans could be found today."
+  ],
+  "sms_app_methods": [
+    "mParivahan — the official MoRTH/NIC citizen app (confirmed live today at mparivahan.parivahan.gov.in, Play Store package com.nic.mparivahan under developer \"National Informatics Centre\"), which carries challan history linked to a vehicle's RC/DL and links through to online payment.",
+    "No Chandigarh-specific SMS short code or challan-enquiry SMS service could be confirmed on any official Chandigarh government page as of this check — the standalone chandigarhtrafficpolice.gov.in site, which would normally publish one, failed to connect today. Treat any SMS number quoted on third-party sites as unverified."
+  ],
+  "court_challan_process": "Chandigarh traffic challans sent to court can be handled online: on https://vcourts.gov.in/virtualcourt/ the \"Select Department\" dropdown carries one Chandigarh entry — \"Chandigarh(Traffic Department)\" — confirmed present on today's check. Selecting it and clicking \"Proceed Now\" opens a search screen with four tabs — Mobile Number, CNR Number, Party Name and Challan/Vehicle No. — each protected by a captcha, confirmed live on today's check. The Virtual Courts site states that payments run through APIs shared by the High Courts and state finance departments, and that for payment problems a user should contact the relevant Subordinate Court, High Court, or the state's Finance and Treasury Department, with refunds and cancellations following the rules of the respective High Court. No Chandigarh-specific compounding notification (which offences the traffic police may settle on the spot versus which must go to court) could be found published and readable on the Chandigarh Police citizen portal's Standing Orders, Notifications and Circulars listing as of this check. Treat drunken driving under section 185 of the Motor Vehicles Act as the clear example of an offence that cannot be compounded and must go before a Judicial Magistrate in person; for any other offence, confirm on your own challan or summons whether it has been sent to court. Long-pending compoundable challans are also cleared through periodic National Lok Adalat sittings — the next national sitting is scheduled for 12 December 2026 (DSLSA Ref. No. 12/DSLSA/ADRW/NLAs/2026/13439, dated 3 November 2026 — Delhi's own dates; confirm your local Chandigarh District Legal Services Authority sitting date separately, as district sittings can differ from Delhi's). This is general information, not legal advice. For your specific case, consult an advocate.",
+  "payment_methods": [
+    "Online on the NextGen eChallan portal (echallan.parivahan.nic.in) through its integrated payment gateway, for challans not yet sent to court — the same route Chandigarh Police's own citizen portal links to as \"Pay Your Traffic Challan\"",
+    "Online through the Virtual Courts portal (vcourts.gov.in), via the Chandigarh(Traffic Department) search, for challans already sent to court",
+    "Online through the mParivahan app, the official MoRTH/NIC citizen app that carries challan history and payment",
+    "In person, before the issuing traffic police unit, an RTO, or a Judicial Magistrate's court, for offences the Motor Vehicles Act does not allow to be compounded online"
+  ],
+  "contacts": [
+    {
+      "label": "National police / traffic emergency helpline",
+      "value": "112"
+    },
+    {
+      "label": "Chandigarh Police Control Room (also handles late-night disabled-vehicle relocation)",
+      "value": "0172-2749194 / 0172-2744100"
+    },
+    {
+      "label": "SSP, Traffic & Security, Chandigarh Police (per the force's own officer directory)",
+      "value": "9779580904"
+    }
+  ],
+  "quirks": [
+    "Chandigarh Police's own citizen portal, portal.chandigarhpolice.gov.in, loaded successfully on today's check and its homepage links \"Pay Your Traffic Challan\" directly to the NextGen eChallan portal (echallan.parivahan.nic.in/challan/challan-services) — confirmed today by following the link. The standalone chandigarhtrafficpolice.gov.in site (and its www. variant), which would normally carry more Chandigarh-specific detail, both failed to connect on today's check, part of a wider outage affecting several state transport/police sites since 14 September 2026.",
+    "Chandigarh appears on vcourts.gov.in's Virtual Courts department dropdown as \"Chandigarh(Traffic Department)\", confirmed present today — so a Chandigarh challan that has reached court can be searched and paid online there, not only settled through a physical court or a Lok Adalat sitting.",
+    "No Chandigarh-specific traffic fine schedule or compounding notification could be found published and readable on the Chandigarh Police portal's Standing Orders, Notifications and Circulars listing as of this check (checked the first page of 452 entries). Treat the central Motor Vehicles Act amounts as the applicable figures unless your own e-challan or court notice states otherwise.",
+    "No challan discount, amnesty or one-time settlement scheme could be confirmed for Chandigarh as of this check — unlike Bihar and Kerala, which are currently running their own schemes. See /challan-discount/ for the current, officially sourced status of every state before expecting one.",
+    "Chandigarh Police's own \"Late Night Towing Facility\" service (0172-2749194 / 0172-2744100 / 112, 11 PM–6 AM) relocates a disabled, unattended vehicle to safety on request — it is not a camera-enforcement or traffic-challan impoundment process, and no official page describing the latter for Chandigarh specifically could be found today."
+  ],
+  "faqs": [
+    {
+      "q": "Which website actually works to check or pay a Chandigarh e-challan right now?",
+      "a": "It depends on the challan's stage. For one not yet sent to court, use the NextGen eChallan portal at echallan.parivahan.nic.in/challan — confirmed live today, and it is the exact portal Chandigarh Police's own citizen portal (portal.chandigarhpolice.gov.in) links to as \"Pay Your Traffic Challan\". For one already sent to court, use vcourts.gov.in/virtualcourt/ and select \"Chandigarh(Traffic Department)\". The standalone chandigarhtrafficpolice.gov.in site returned a connection failure on today's check."
+    },
+    {
+      "q": "Can I check or pay a Chandigarh court-referred traffic challan online?",
+      "a": "Yes — Chandigarh is listed on the national Virtual Courts portal (vcourts.gov.in/virtualcourt/) under the entry \"Chandigarh(Traffic Department)\", confirmed present today. Search by Mobile Number, CNR Number, Party Name or Challan/Vehicle No., then pay online through the integrated payment flow."
+    },
+    {
+      "q": "Is there a discount on pending Chandigarh traffic challans?",
+      "a": "No scheme could be confirmed as of this check. See /challan-discount/ for the current, officially sourced status of every state before expecting a discount, and pay the full amount shown on your challan unless an official order says otherwise."
+    },
+    {
+      "q": "What number do I call if my vehicle broke down or was moved overnight in Chandigarh?",
+      "a": "Chandigarh Police's own Late Night Towing Facility page says to call the Police Control Room on 112, 0172-2749194 or 0172-2744100 between 11 PM and 6 AM; they relocate a disabled, unattended vehicle to a nearby mechanic's shop, your residence, or a police station for safekeeping. This is a breakdown-safety service, not a process for retrieving a vehicle impounded over a traffic challan."
+    }
+  ],
+  "fine_overrides": {},
+  "sources": [
+    "https://portal.chandigarhpolice.gov.in/public",
+    "https://portal.chandigarhpolice.gov.in/public/Pages/contact-details",
+    "https://portal.chandigarhpolice.gov.in/public/Services_Rendered/LateNightTowingFacility",
+    "https://portal.chandigarhpolice.gov.in/public/Pages/Standing-Orders-Notifications-and-Circulars",
+    "https://echallan.parivahan.nic.in/challan",
+    "https://echallan.parivahan.nic.in/challan/challan-services",
+    "https://echallan.parivahan.nic.in/grievance",
+    "https://echallan.parivahan.nic.in/echallanreport/",
+    "https://vcourts.gov.in/virtualcourt/",
+    "https://mparivahan.parivahan.gov.in",
+    "https://dslsa.org/notification-regarding-national-lok-adalat-to-be-held-on-12-12-2026/"
+  ],
+  "last_verified": "2026-12-11"
+}
