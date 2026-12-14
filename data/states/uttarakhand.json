@@ -1,0 +1,120 @@
+{
+  "slug": "uttarakhand",
+  "name": "Uttarakhand",
+  "abbr": "UK",
+  "target_keyword": "traffic challan uttarakhand",
+  "portals": [
+    {
+      "label": "NextGen eChallan – Check Pending Challan Status / Pay Challan (linked today from the Uttarakhand Transport Department's own \"Compounding of E-Challan\" service)",
+      "url": "https://echallan.parivahan.nic.in/challan",
+      "scope": "both"
+    },
+    {
+      "label": "NextGen eChallan – E-Challan Payment Services hub (all citizen services)",
+      "url": "https://echallan.parivahan.nic.in/challan/challan-services",
+      "scope": "both"
+    },
+    {
+      "label": "Virtual Courts (eCommittee, Supreme Court of India) – Uttarakhand(Traffic Department) / Uttarakhand(Transport Department) for court-stage challans",
+      "url": "https://vcourts.gov.in/virtualcourt/",
+      "scope": "both"
+    },
+    {
+      "label": "Uttarakhand Transport Department – confirmed live today; its \"Compounding of E-Challan\" link points to the NextGen portal above, and it carries the Offences and Penalties list and Regional/Sub-Regional Transport Office addresses",
+      "url": "https://transport.uk.gov.in",
+      "scope": "check"
+    },
+    {
+      "label": "NextGen eChallan – Grievance Entry Form (wrong / disputed challan)",
+      "url": "https://echallan.parivahan.nic.in/grievance",
+      "scope": "check"
+    }
+  ],
+  "check_steps": [
+    "Uttarakhand's own transactional/police sites — dehraduntrafficpolice.uk.gov.in and the wider uttarakhandpolice.uk.gov.in cluster — failed to connect on today's check, part of the same wider outage affecting several state transport/police sites since 14 September 2026. The state's Transport Department homepage (transport.uk.gov.in) is live today, and its own \"Compounding of E-Challan\" link under Online Services points straight to the national NextGen portal below — so use that route.",
+    "Go to https://echallan.parivahan.nic.in/challan/challan-services and open the \"Check Pending Challan Status\" tile (the portal loaded today, confirmed reachable).",
+    "Pick one of three tabs — \"Challan Number\", \"Vehicle Number\" or \"DL Number\" — fill in the identifier plus the captcha shown, and click \"GET DETAILS\".",
+    "For a challan that HAS gone to court: go to https://vcourts.gov.in/virtualcourt/ and open the \"Select Department\" dropdown. It carries two Uttarakhand entries — \"Uttarakhand(Traffic Department)\" and \"Uttarakhand(Transport Department)\" — both confirmed present on today's check. Pick whichever matches your challan and click \"Proceed Now\".",
+    "The Virtual Court search screen offers four tabs — \"Mobile Number\", \"CNR Number\", \"Party Name\" and \"Challan/ Vehicle No.\" — pick whichever identifier you have, fill the captcha and submit.",
+    "Uttarakhand Transport Department's own \"Offences and Penalties\" document, linked from its Citizen's Corner, is a scanned/image PDF that could not be read as text on today's check — it cannot be used to confirm a specific fine amount, so treat the figure shown on your own e-challan or the NextGen portal as authoritative."
+  ],
+  "pay_steps": [
+    "From https://echallan.parivahan.nic.in/challan/challan-services click the \"Pay Challan\" tile — the same three-tab search screen (Challan Number / Vehicle Number / DL Number) opens, headed \"PAY CHALLAN\".",
+    "Enter your identifier plus whichever second field the tab demands, fill the captcha box and click \"GET DETAILS\".",
+    "Check the offence description and amount shown before paying — no challan discount or settlement scheme could be confirmed for Uttarakhand as of this check (see /challan-discount/ for the current, separately-sourced status of every state we track), so pay the full amount shown.",
+    "Select the pending challan and proceed to the integrated payment gateway to pay online (card, net banking or UPI), then download and save the payment receipt immediately once the payment confirms.",
+    "If the challan has already gone to court, pay instead through https://vcourts.gov.in/virtualcourt/ by selecting \"Uttarakhand(Traffic Department)\" or \"Uttarakhand(Transport Department)\", searching the case, and paying through the integrated payment flow there.",
+    "If a payment was deducted but the challan still shows pending on NextGen, do not pay again — use its \"Check Pending Transaction\" service first, then file a grievance at https://echallan.parivahan.nic.in/grievance if it stays unresolved.",
+    "Offences the Motor Vehicles Act does not allow to be compounded online (for example drunken driving under section 185) cannot be paid through either online route and must go through a court appearance instead."
+  ],
+  "sms_app_methods": [
+    "mParivahan — the official MoRTH/NIC citizen app (confirmed live today at mparivahan.parivahan.gov.in), which carries challan history linked to a vehicle's RC/DL and links through to online payment.",
+    "No Uttarakhand-specific SMS short code or state challan-enquiry SMS service could be confirmed on any official Uttarakhand government page as of this check — the state police sites that would normally publish one failed to connect today. Treat any SMS number quoted on third-party sites as unverified."
+  ],
+  "court_challan_process": "A challan the traffic police send to court can be handled online: on https://vcourts.gov.in/virtualcourt/ the \"Select Department\" dropdown carries two Uttarakhand entries — \"Uttarakhand(Traffic Department)\" and \"Uttarakhand(Transport Department)\" — both confirmed present on today's check. Selecting either and clicking \"Proceed Now\" opens a search screen with four tabs — Mobile Number, CNR Number, Party Name and Challan/Vehicle No. — each protected by a captcha. The Virtual Courts site states that payments run through APIs shared by the High Courts and state finance departments, and that for payment problems a user should contact the relevant Subordinate Court, High Court, or the state's Finance and Treasury Department, with refunds and cancellations following the rules of the respective High Court. No Uttarakhand-specific compounding notification (which offences the traffic police may settle on the spot versus which must go to court) could be confirmed readable on any official Uttarakhand government page as of this check — the Transport Department's own \"Offences and Penalties\" document is a scanned/image PDF that could not be read as text. Treat drunken driving under section 185 of the Motor Vehicles Act as the clear example of an offence that cannot be compounded and must go before a Judicial Magistrate in person; for any other offence, confirm on your own challan or summons whether it has been sent to court. Long-pending compoundable challans are also cleared through periodic National Lok Adalat sittings: Uttarakhand sat on the national date of 12 December 2026, the fourth and last National Lok Adalat of 2026 (confirmed via district-level press coverage; no Uttarakhand State Legal Services Authority deviation from the national date was found, unlike Delhi and Karnataka in earlier 2026 rounds). No 2027 National Lok Adalat calendar has been published by NALSA or any state legal services authority as of 14 December 2026 — see /challan-discount/ for the current sitting schedule. This is general information, not legal advice. For your specific case, consult an advocate.",
+  "payment_methods": [
+    "Online on the NextGen eChallan portal (echallan.parivahan.nic.in) through its integrated payment gateway, for challans not yet sent to court",
+    "Online through the Virtual Courts portal (vcourts.gov.in), via the Uttarakhand(Traffic Department) or Uttarakhand(Transport Department) search, for challans already sent to court",
+    "Online through the mParivahan app, the official MoRTH/NIC citizen app that carries challan history and payment",
+    "In person, before the issuing traffic police unit, a Regional/Sub-Regional Transport Office, or a Judicial Magistrate's court, for offences the Motor Vehicles Act does not allow to be compounded online"
+  ],
+  "contacts": [
+    {
+      "label": "National police / traffic emergency helpline",
+      "value": "112"
+    },
+    {
+      "label": "Regional Transport Office, Dehradun",
+      "value": "0135-2743432"
+    },
+    {
+      "label": "Regional Transport Office, Haldwani",
+      "value": "05946-260207"
+    },
+    {
+      "label": "Regional Transport Office, Almora",
+      "value": "05962-298435"
+    },
+    {
+      "label": "Regional Transport Office, Pauri",
+      "value": "01368-223003"
+    }
+  ],
+  "quirks": [
+    "Uttarakhand's own transactional/police sites — dehraduntrafficpolice.uk.gov.in and the wider uttarakhandpolice.uk.gov.in cluster — failed to connect on today's check, part of a wider outage affecting several state transport/police sites since 14 September 2026. This has not affected the Uttarakhand Transport Department's own homepage (transport.uk.gov.in), the national NextGen eChallan portal (echallan.parivahan.nic.in) or the Virtual Courts portal (vcourts.gov.in), all three of which loaded successfully today.",
+    "Uttarakhand's own Transport Department site directly confirms the NextGen route: its \"Compounding of E-Challan\" link under Online Services points straight to echallan.parivahan.nic.in/challan/challan-services, not to a separate state-run payment tool.",
+    "Uttarakhand IS listed on vcourts.gov.in's Virtual Courts department dropdown, with two entries (Traffic Department and Transport Department) confirmed present today — so an Uttarakhand challan that has reached court can be searched and paid online there, not only settled through a physical court or a Lok Adalat sitting.",
+    "No Uttarakhand-specific traffic fine schedule could be confirmed from a readable official source as of this check — the Transport Department's own \"Offences and Penalties\" document is a scanned/image PDF, not extractable text. Treat the central Motor Vehicles Act amounts as the applicable figures unless your own e-challan or court notice states otherwise.",
+    "No challan discount, amnesty or one-time settlement scheme could be confirmed for Uttarakhand as of this check — unlike Bihar and Kerala, which are currently running their own schemes. See /challan-discount/ for the current, officially sourced status of every state before expecting one.",
+    "Uttarakhand sat on the national date of 12 December 2026 for the fourth National Lok Adalat of 2026, with no state-specific deviation found (unlike Delhi, which has twice postponed its own 2026 sittings) — see /challan-discount/ for the current Lok Adalat tracker."
+  ],
+  "faqs": [
+    {
+      "q": "Which website actually works to check or pay an Uttarakhand e-challan right now?",
+      "a": "Use the NextGen eChallan portal at echallan.parivahan.nic.in/challan — confirmed live today, and it is the exact route the Uttarakhand Transport Department's own site (transport.uk.gov.in) links to under \"Compounding of E-Challan\". Uttarakhand's own police sites (dehraduntrafficpolice.uk.gov.in and others) failed to connect on today's check."
+    },
+    {
+      "q": "Can I check or pay an Uttarakhand court-referred traffic challan online?",
+      "a": "Yes — Uttarakhand is listed on the national Virtual Courts portal (vcourts.gov.in/virtualcourt/) under two entries, \"Uttarakhand(Traffic Department)\" and \"Uttarakhand(Transport Department)\", confirmed present today. Search by Mobile Number, CNR Number, Party Name or Challan/Vehicle No., then pay online through the integrated payment flow."
+    },
+    {
+      "q": "Is there a discount on pending Uttarakhand traffic challans?",
+      "a": "No scheme could be confirmed as of this check. See /challan-discount/ for the current, officially sourced status of every state we track before expecting one, and pay the full amount shown on your challan."
+    },
+    {
+      "q": "What is the fine for a traffic offence in Uttarakhand?",
+      "a": "No Uttarakhand-specific fine schedule could be confirmed from a readable official source as of this check — the Transport Department's own \"Offences and Penalties\" document is a scanned image, not extractable text. The amount shown on your own e-challan or on the NextGen portal is the figure that applies; it follows the central Motor Vehicles Act schedule unless the document states otherwise."
+    }
+  ],
+  "fine_overrides": {},
+  "sources": [
+    "https://echallan.parivahan.nic.in/challan",
+    "https://echallan.parivahan.nic.in/challan/challan-services",
+    "https://echallan.parivahan.nic.in/grievance",
+    "https://vcourts.gov.in/virtualcourt/",
+    "https://transport.uk.gov.in",
+    "https://transport.uk.gov.in/organization-type/regional-offices/",
+    "https://mparivahan.parivahan.gov.in"
+  ],
+  "last_verified": "2026-12-14"
+}

@@ -14,7 +14,7 @@
     },
     {
       "date": "2026-12-12",
-      "status": "scheduled"
+      "status": "held"
     }
   ],
   "delhi_token": {
@@ -39,7 +39,13 @@
       "state_slug": "delhi",
       "sitting_date": "2026-10-25",
       "replaces_date": "2026-10-10",
-      "note": "Delhi's National Lok Adalat has moved twice. It was first postponed from 12 September 2026 to Saturday 10 October 2026, by Ref. No. 10/DSLSA/ADRW/NLAs/2026/10673 dated 25 August 2026, because the Delhi High Court had declared 12 September a court sitting day for courts subordinate to it (Notification No.85/G-4/Genl.-I/DHC dated 21 August 2026). It was then postponed again, from 10 October 2026 to Sunday 25 October 2026, by Ref. No. 10/DSLSA/ADRW/NLAs/2026/11105 dated 9 September 2026, because the Delhi High Court declared 10 October itself a court sitting day for subordinate courts (Notification No.86/G-4/Genl.-I/DHC dated 8 September 2026). If your challan is in Delhi, 25 October 2026 is the date that applies to you, and the traffic-challan token download window now opens 19 October 2026 at 10 a.m., not 5 October."
+      "note": "Delhi's third National Lok Adalat of 2026 moved twice. It was first postponed from 12 September 2026 to Saturday 10 October 2026, by Ref. No. 10/DSLSA/ADRW/NLAs/2026/10673 dated 25 August 2026, because the Delhi High Court had declared 12 September a court sitting day for courts subordinate to it (Notification No.85/G-4/Genl.-I/DHC dated 21 August 2026). It was then postponed again, from 10 October 2026 to Sunday 25 October 2026, by Ref. No. 10/DSLSA/ADRW/NLAs/2026/11105 dated 9 September 2026, because the Delhi High Court declared 10 October itself a court sitting day for subordinate courts (Notification No.86/G-4/Genl.-I/DHC dated 8 September 2026). This was Delhi's observance of the September round only — it does not affect the December round below."
+    },
+    {
+      "state_slug": "delhi",
+      "sitting_date": "2027-01-09",
+      "replaces_date": "2026-12-12",
+      "note": "Delhi's fourth National Lok Adalat of 2026 — nationally held 12 December 2026 — was itself postponed for Delhi, to Saturday 9 January 2027, by a North-West DLSA notice posted 20 November 2026 titled 'Notification regarding postponement of National Lok Adalat to be held on 12.12.2026 to 09.01.2027', the same pattern (and likely the same cause — the Delhi High Court declaring the original date a working day for subordinate courts) as the September round's two postponements above. The full DSLSA notification text and reference number were not independently fetched — the North-West DLSA post carries only the title, with no linked PDF — so the reference number reported in press coverage (12/DSLSA/ADRW/NLAs/2026/14053, dated 18 November 2026) is recorded here as press-sourced, not read directly; confirm the token window on the Delhi Traffic Police portal nearer the date. If your challan is in Delhi, 9 January 2027 — not 12 December 2026 — is the date that applies to you. No national 2027 calendar has been published yet by NALSA or any other state's SLSA as of 14 December 2026; this Delhi-specific reschedule is the only 2027 Lok Adalat date found on any official source so far."
     }
   ],
   "sources": [
@@ -62,7 +68,8 @@
     "https://cdnbbsr.s3waas.gov.in/s395b7a6d9a47c56ff9118bb45379fc884/uploads/2026/09/202609101222120803.pdf",
     "https://delhi.nalsa.gov.in/notifications/",
     "https://dslsa.org/notification-regarding-national-lok-adalat-to-be-held-on-12-12-2026/",
-    "https://cdnbbsr.s3waas.gov.in/s395b7a6d9a47c56ff9118bb45379fc884/uploads/2026/11/20261104432891754.pdf"
+    "https://cdnbbsr.s3waas.gov.in/s395b7a6d9a47c56ff9118bb45379fc884/uploads/2026/11/20261104432891754.pdf",
+    "https://dslsa.org/nwd/?p=6468"
   ],
-  "last_verified": "2026-12-11"
+  "last_verified": "2026-12-14"
 }
