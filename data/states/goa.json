@@ -1,0 +1,128 @@
+{
+  "slug": "goa",
+  "name": "Goa",
+  "abbr": "GA",
+  "target_keyword": "traffic challan goa",
+  "portals": [
+    {
+      "label": "MoRTH eChallan (legacy national portal) – Know Your Challan Details / Online Payment of Challans — the exact route Goa's own Transport Department site links to; unreachable today, part of a wider outage affecting the legacy portal and several state transport/police sites since 14 September 2026",
+      "url": "https://echallan.parivahan.gov.in/index/accused-challan",
+      "scope": "both"
+    },
+    {
+      "label": "NextGen eChallan – Check Pending Challan Status / Pay Challan (the newer national portal; confirmed live today, independent of the legacy-portal outage above)",
+      "url": "https://echallan.parivahan.nic.in/challan",
+      "scope": "both"
+    },
+    {
+      "label": "NextGen eChallan – Grievance Entry Form (wrong / disputed challan)",
+      "url": "https://echallan.parivahan.nic.in/grievance",
+      "scope": "check"
+    },
+    {
+      "label": "Goa Directorate of Transport – confirmed live today; its own \"Know Your Challan Details\" and \"Online Payment of Challans\" links both point to the legacy portal above, and it carries the Fees/Taxes & Penalty schedule and all 13 RTO/enforcement office addresses",
+      "url": "https://goatransport.gov.in",
+      "scope": "check"
+    },
+    {
+      "label": "Goa Directorate of Transport – Public Grievances Offices (RTO and enforcement-office contacts by taluka)",
+      "url": "https://goatransport.gov.in/Public_Grievances_Offices",
+      "scope": "check"
+    }
+  ],
+  "check_steps": [
+    "Goa Traffic Police's own challan-specific pages were not found reachable today, but the state's Directorate of Transport homepage (goatransport.gov.in) is live, and its \"Know Your Challan Details\" link under Online Services points straight to the national MoRTH eChallan portal at https://echallan.parivahan.gov.in/index/accused-challan — the same route a Goa Police Traffic HQ public notice (DI/INF/AXP/NP/PD/SN/2025/1223, 26 February 2025) names as one of the official ways a challan reaches a violator and gets compounded.",
+    "That legacy portal (echallan.parivahan.gov.in) failed to connect on today's check — the same ongoing outage that has affected it and several state transport/police sites since 14 September 2026. As a working alternative, go to https://echallan.parivahan.nic.in/challan (confirmed reachable today) and open the \"Check Pending Challan Status\" tile.",
+    "Pick one of the identifier tabs — Challan Number, Vehicle Number or DL Number — fill it in with the captcha shown, and click \"GET DETAILS\".",
+    "Goa is NOT listed on the national Virtual Courts portal's (vcourts.gov.in/virtualcourt/) \"Select Department\" dropdown as of today's check (unlike Haryana, Karnataka, Kerala, Delhi and several other states, which do have entries) — so a Goa challan that has gone to court cannot be looked up through that route; it must be tracked through the court named on the summons itself.",
+    "The Goa Transport Department's own \"Fine - Traffic Offences\" and \"Fine - Motor Vehicle Offences\" tables (under Fees, Taxes & Penalty) are readable today, but the figures they show for several sections are visibly the pre-2019-amendment Motor Vehicles Act penalty levels, not the enhanced fines the amended Act has carried since September 2019 — do not rely on that page for the amount actually due; use the figure printed on your own e-challan or the one the eChallan portal shows."
+  ],
+  "pay_steps": [
+    "A Goa Police Traffic HQ public notice (DI/INF/AXP/NP/PD/SN/2025/1223, Panaji, 26 February 2025) states that from 1 March 2025 no cash is accepted while compounding Motor Vehicle Act/Rules challans in Goa — every compoundable challan must be paid digitally, by debit/credit card, by scanning the QR code generated on the police e-challan machine at the roadside, or online through https://echallan.parivahan.gov.in/index/accused-challan, the same link the notice says is also sent to the violator's mobile number.",
+    "If that legacy portal link is down (as on today's check), use the NextGen eChallan portal instead: open https://echallan.parivahan.nic.in/challan/challan-services and click the \"Pay Challan\" tile.",
+    "Enter your identifier (Challan Number, Vehicle Number or DL Number) plus the captcha, click \"GET DETAILS\", then check the offence and amount shown before paying — the amount on the portal or your own challan is authoritative, not any schedule printed elsewhere.",
+    "No challan discount or one-time settlement scheme could be confirmed for Goa as of this check (see /challan-discount/ for the current, officially sourced status of every state tracked there), so pay the full amount shown.",
+    "Select the pending challan and proceed to the integrated payment gateway to pay online, then download and save the payment receipt immediately once the payment confirms.",
+    "If a payment was deducted but the challan still shows pending, do not pay again — use NextGen eChallan's \"Check Pending Transaction\" service first, then file a grievance at https://echallan.parivahan.nic.in/grievance if it stays unresolved.",
+    "Offences the Motor Vehicles Act does not allow to be compounded on the spot (for example drunken driving under section 185) cannot be paid through either online route and must go before a Magistrate's court in Goa instead."
+  ],
+  "sms_app_methods": [
+    "mParivahan — the official MoRTH/NIC citizen app (confirmed live today at mparivahan.parivahan.gov.in), which carries challan history linked to a vehicle's RC/DL and links through to online payment.",
+    "No Goa-specific SMS short code or state challan-enquiry SMS service could be confirmed on any official Goa government page as of this check. The 26 February 2025 Goa Police Traffic HQ notice confirms only that a payment link is sent to the violator's own registered mobile number after a challan is issued — treat any other SMS number quoted on third-party sites as unverified."
+  ],
+  "court_challan_process": "Goa does not currently have an entry on the national Virtual Courts portal's (vcourts.gov.in/virtualcourt/) \"Select Department\" dropdown, which was checked live today and lists Assam, Chandigarh, Chhattisgarh, Delhi, Gujarat, Haryana, Himachal Pradesh, Jammu and Kashmir, Karnataka, Kerala, Madhya Pradesh, Maharashtra, Manipur, Meghalaya, Odisha, Punjab, Rajasthan, Tamil Nadu, Tripura, Uttarakhand, Uttar Pradesh and West Bengal, but not Goa. This means a Goa traffic challan that the police refer to court cannot currently be searched or paid through that national online route — it has to be pursued through the Magistrate's court named on the summons itself, in person or through an advocate, following the normal court process. Offences the Motor Vehicles Act does not allow a traffic officer to compound on the spot — drunken driving under section 185 is the clearest example — always go this route rather than through either eChallan portal. Long-pending compoundable challans are also cleared through periodic National Lok Adalat sittings: no Goa-specific deviation from the 2026 national sitting dates (most recently 12 December 2026, the fourth and last National Lok Adalat of 2026) was found on any official source as of this check, unlike Delhi and Karnataka, which have both separately postponed sittings for their own courts this year — see /challan-discount/ for the current sitting schedule. This is general information, not legal advice. For your specific case, consult an advocate.",
+  "payment_methods": [
+    "Online on the NextGen eChallan portal (echallan.parivahan.nic.in) through its integrated payment gateway, for challans not yet sent to court",
+    "Online on the legacy MoRTH eChallan portal (echallan.parivahan.gov.in/index/accused-challan) — the route Goa's own Transport Department and Traffic Police name, though it failed to connect on today's check",
+    "In person, by debit/credit card or by scanning the QR code generated on the police e-challan machine at the roadside — cash is not accepted for compounding Motor Vehicle Act/Rules challans in Goa since 1 March 2025, per the Goa Police Traffic HQ's own notice",
+    "Online through the mParivahan app, the official MoRTH/NIC citizen app that carries challan history and payment",
+    "In person, before a Magistrate's court in Goa, for offences the Motor Vehicles Act does not allow to be compounded on the spot — Goa has no Virtual Courts portal entry for this route"
+  ],
+  "contacts": [
+    {
+      "label": "National police / traffic emergency helpline",
+      "value": "112"
+    },
+    {
+      "label": "Director of Transport, Headquarters, Porvorim",
+      "value": "8956665379"
+    },
+    {
+      "label": "Assistant Director of Transport, North, Panaji",
+      "value": "8956470064 / 8956470065"
+    },
+    {
+      "label": "Assistant Director of Transport, South, Margao",
+      "value": "8956470067"
+    },
+    {
+      "label": "Assistant Director of Transport, Vasco",
+      "value": "8956665329"
+    }
+  ],
+  "quirks": [
+    "Goa's Traffic Police / Police Department sites were not found reachable on today's check, but the state's Directorate of Transport homepage (goatransport.gov.in) is live, and its own \"Know Your Challan Details\" and \"Online Payment of Challans\" links both point to the legacy national portal (echallan.parivahan.gov.in) — the same portal a Goa Police Traffic HQ notice (26 February 2025) names as the official online payment route, and which is currently part of a wider outage affecting several state transport/police sites since 14 September 2026.",
+    "Since 1 March 2025, cash is not accepted while compounding Motor Vehicle Act/Rules challans anywhere in Goa, per a Goa Police Traffic HQ public notice (Ref. DI/INF/AXP/NP/PD/SN/2025/1223) — every compoundable challan must be paid by card, by the QR code generated on the police e-challan machine, or through the eChallan portal link sent to the violator's mobile number.",
+    "Goa is NOT listed on the national Virtual Courts portal (vcourts.gov.in/virtualcourt/) as of today's check, unlike many other states — a Goa challan sent to court has to be pursued through the named Magistrate's court in person, not through that online route.",
+    "Goa Transport Department's own published \"Fine - Traffic Offences\" / \"Fine - Motor Vehicle Offences\" tables are readable today but show penalty levels (for example ₹500 under section 177, ₹2,000 for driving without a licence under section 181) that predate the enhanced fines the amended Motor Vehicles Act has carried since September 2019 — treat that table as outdated and rely instead on the amount shown on your own e-challan or on the eChallan portal.",
+    "No challan discount, amnesty or one-time settlement scheme could be confirmed for Goa as of this check — unlike Bihar and Kerala, which are currently running their own schemes. See /challan-discount/ for the current, officially sourced status of every state before expecting one.",
+    "No Goa-specific deviation from the national 2026 Lok Adalat sitting dates was found on any official source as of this check (most recently 12 December 2026) — see /challan-discount/ for the current tracker."
+  ],
+  "faqs": [
+    {
+      "q": "Which website actually works to check or pay a Goa e-challan right now?",
+      "a": "Goa's own Transport Department site (goatransport.gov.in) links to the legacy MoRTH eChallan portal (echallan.parivahan.gov.in), which failed to connect on today's check as part of a wider, long-running outage affecting several state transport sites since 14 September 2026. The NextGen eChallan portal at echallan.parivahan.nic.in/challan was confirmed live today and offers the same Check Pending Challan Status / Pay Challan services."
+    },
+    {
+      "q": "Can I pay a Goa traffic challan with cash?",
+      "a": "No. A Goa Police Traffic HQ notice (26 February 2025) states that from 1 March 2025, cash is not accepted while compounding Motor Vehicle Act/Rules challans in Goa. You must pay by debit/credit card, by scanning the QR code on the police e-challan machine, or online through the eChallan portal link sent to your mobile number."
+    },
+    {
+      "q": "Can I check or pay a Goa court-referred traffic challan online?",
+      "a": "Not through the national Virtual Courts portal — Goa does not have an entry on its \"Select Department\" dropdown as of today's check, unlike many other states. A Goa challan sent to court has to be pursued through the Magistrate's court named on the summons, in person or through an advocate."
+    },
+    {
+      "q": "Is there a discount on pending Goa traffic challans?",
+      "a": "No scheme could be confirmed as of this check. See /challan-discount/ for the current, officially sourced status of every state tracked there before expecting one, and pay the full amount shown on your challan."
+    },
+    {
+      "q": "What is the fine for a traffic offence in Goa?",
+      "a": "Goa Transport Department's own published fine tables are readable but show penalty levels that predate the Motor Vehicles (Amendment) Act, 2019's enhanced fines — they do not reflect current amounts. The figure shown on your own e-challan or on the eChallan portal is the one that applies."
+    }
+  ],
+  "fine_overrides": {},
+  "sources": [
+    "https://goatransport.gov.in",
+    "https://goatransport.gov.in/Public_Grievances_Offices",
+    "https://goatransport.gov.in/Contact",
+    "https://goatransport.gov.in/FeePenalty",
+    "https://www.goa.gov.in/wp-content/uploads/2025/02/CHALLANS-THROUGH.pdf",
+    "https://echallan.parivahan.gov.in/index/accused-challan",
+    "https://echallan.parivahan.nic.in/challan",
+    "https://echallan.parivahan.nic.in/challan/challan-services",
+    "https://echallan.parivahan.nic.in/grievance",
+    "https://vcourts.gov.in/virtualcourt/",
+    "https://mparivahan.parivahan.gov.in"
+  ],
+  "last_verified": "2026-12-16"
+}

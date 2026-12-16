@@ -287,9 +287,15 @@ describe('loaders on the seeded repo data', () => {
       }
     }
   });
-  it('loadLokAdalat parses the seeded file with all four 2026 sittings', () => {
+  it('loadLokAdalat parses the seeded file with all four 2026 sittings plus the next scheduled one', () => {
     const la = loadLokAdalat();
-    expect(la.national_sittings.map((s) => s.date)).toEqual(['2026-03-14', '2026-05-09', '2026-09-12', '2026-12-12']);
+    expect(la.national_sittings.map((s) => s.date)).toEqual([
+      '2026-03-14',
+      '2026-05-09',
+      '2026-09-12',
+      '2026-12-12',
+      '2027-01-09'
+    ]);
   });
   it('loadRtoFiles tolerates a missing rto dir and loads the real one', () => {
     expect(loadRtoFiles(join(tmpdir(), 'definitely-missing-rto-dir'))).toEqual([]);
