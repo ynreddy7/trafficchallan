@@ -80,6 +80,17 @@ faqs:
       against the vehicle's engine and chassis number checked against RTO data
       instead. Update the Vahan mobile number once you are through, so the next
       challan does not have the same problem.
+  - q: E-challan jama karne ka tarika kya hai?
+    a: >-
+      Sabse seedha tarika hai parivahan ke national portal par jaana —
+      echallan.parivahan.gov.in (legacy states) ya NextGen portal
+      echallan.parivahan.nic.in (27 states aur UT). Challan number, vehicle
+      number ya DL number daalkar search karein, OTP se verify karein, aur UPI,
+      debit card, credit card ya net banking se payment karein. Agar challan
+      Virtual Court mein forward ho chuka hai, to vcourts.gov.in par jaakar
+      payment karein, lekin ek hi jagah pay karein — dono jagah pay karne se
+      double payment ho sakta hai. Poora step-by-step process is page ke upar
+      diya gaya hai.
 ---
 <div class="answer-box">Pay an e-challan on one of the two national MoRTH portals: <strong>echallan.parivahan.gov.in</strong> (Delhi, Telangana, UP, AP, MP and others) or the NextGen portal <strong>echallan.parivahan.nic.in</strong>, which serves 27 states and UTs including Maharashtra, Karnataka, Tamil Nadu, Gujarat and West Bengal.</div>
 
