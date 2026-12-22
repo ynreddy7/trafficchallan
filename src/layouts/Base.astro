@@ -17,7 +17,24 @@ interface Props {
    * (/about/); homepage, guides and feature pages keep the suffix. */
   brandSuffix?: boolean;
 }
-const { title, description, path, jsonld = [], breadcrumbs, dateModified, brandSuffix = true } = Astro.props;
+const { title, description: suppliedDescription, path, jsonld = [], breadcrumbs, dateModified, brandSuffix = true } = Astro.props;
+
+// Keep search and social snippets concise without shortening article text.
+const topic = breadcrumbs?.at(-1)?.name;
+function pageSummary() {
+  if (path === '/calculator/') return 'Estimate traffic fines by offence and state. Compare first and repeat amounts, then check the notice before paying on a government portal.';
+  if (path === '/echallan-parivahan/') return 'Find where to check an e-challan by state. Compare the national and state services and confirm the issuing authority before paying.';
+  if (path === '/rto-codes/') return 'Look up an Indian registration prefix by code, city or state. Find the registering office and check the directory sources and dates.';
+  if (path === '/compare/') return 'Compare traffic fines by state and offence. See where local schedules differ from the central law and check the sources and dates.';
+  if (path === '/fines/driving-without-helmet/') return 'Check the helmet challan rules under sections 129 and 194D, compare state amounts and see how a violation can affect your driving licence.';
+  if (topic && path.startsWith('/rto-codes/')) return topic + ' and registering offices. Look up a plate prefix and check the directory sources and review date.';
+  if (topic && path.startsWith('/fines/')) return topic.endsWith(' fines list')
+    ? topic + ' by offence. Compare state and central amounts, check the relevant sections and review the sources.'
+    : topic + ' in India. Check the legal section, first and repeat penalties, state differences and payment steps.';
+  if (topic && path.endsWith('-e-challan/') && topic.endsWith(' e-Challan')) return topic + ' guide. Find the right portal, check a notice, review payment options and see how to raise a dispute.';
+  return suppliedDescription;
+}
+const description = pageSummary();
 const canonical = ORIGIN + path;
 const blocks = [
   orgJsonLd(),
