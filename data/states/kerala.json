@@ -1,0 +1,103 @@
+{
+  "slug": "kerala",
+  "name": "Kerala",
+  "abbr": "KL",
+  "target_keyword": "kerala e challan",
+  "portals": [
+    {
+      "label": "NextGen eChallan – Check Pending Challan Status / Pay Challan (confirmed today to carry Kerala's own challan records)",
+      "url": "https://echallan.parivahan.nic.in/challan",
+      "scope": "both"
+    },
+    {
+      "label": "NextGen eChallan – E-Challan Payment Services hub (all citizen services)",
+      "url": "https://echallan.parivahan.nic.in/challan/challan-services",
+      "scope": "both"
+    },
+    {
+      "label": "NextGen eChallan – state-wise enforcement dashboard (shows Kerala's own challan, disposal and collection figures)",
+      "url": "https://echallan.parivahan.nic.in/echallanreport/",
+      "scope": "check"
+    },
+    {
+      "label": "Virtual Courts (eCommittee, Supreme Court of India) – Kerala(Police Department) / Kerala(Transport Department) for court-stage challans",
+      "url": "https://vcourts.gov.in/virtualcourt/",
+      "scope": "both"
+    },
+    {
+      "label": "NextGen eChallan – Grievance Entry Form (wrong / disputed challan)",
+      "url": "https://echallan.parivahan.nic.in/grievance",
+      "scope": "check"
+    }
+  ],
+  "check_steps": [
+    "Kerala's own dedicated check/pay portals — mvd.kerala.gov.in, echallan.keralapolice.gov.in and payment.keralapolice.gov.in — all failed to connect on today's check, consistent with a wider outage affecting several state transport/police sites since 14 September 2026. Kerala Police's own homepage (keralapolice.gov.in), which DID load today, links its own e-challan service (\"ഇ- ചലാൻ\") straight to the national NextGen portal, confirming NextGen is the genuine official route to use while the state's own sites are down — not a workaround of our own choosing.",
+    "For a challan NOT yet sent to court: go to https://echallan.parivahan.nic.in/challan/challan-services and open the \"Check Pending Challan Status\" tile. A direct check of the portal's own state-wise enforcement dashboard today (echallanreport, filtered to Kerala) confirms Kerala is a live state on it, with its own current totals showing (4.96 crore total challans, 2.09 crore pending, ₹1,597.65 crore pending amount, 42.1% pending rate) — so this portal genuinely holds Kerala's records, not just a generic form.",
+    "On the \"CHECK PENDING CHALLAN STATUS\" screen pick one of three tabs: \"Challan Number\", \"Vehicle Number\" or \"DL Number\", fill in the identifier plus the captcha shown, and click \"GET DETAILS\" (confirmed live on today's check).",
+    "For a challan that HAS gone to court: go to https://vcourts.gov.in/virtualcourt/ and open the \"Select Department\" dropdown. Kerala has two listed entries — \"Kerala(Police Department)\" and \"Kerala(Transport Department)\" — confirmed present on today's check. Pick the one matching who issued your challan (traffic police vs the Motor Vehicles Department/RTO); if you are not sure, your challan slip or court summons names the issuing authority.",
+    "The Kerala Virtual Court search screen (confirmed live today for both departments) offers tabs such as \"Mobile Number\", \"CNR Number\", \"Party Name\" and \"Challan/ Vehicle No.\" — pick whichever identifier you have, fill the captcha and submit."
+  ],
+  "pay_steps": [
+    "From https://echallan.parivahan.nic.in/challan/challan-services click the \"Pay Challan\" tile — the same three-tab search screen (Challan Number / Vehicle Number / DL Number) opens, headed \"PAY CHALLAN\".",
+    "Enter your identifier plus whichever second field the tab demands, fill the captcha box and click \"GET DETAILS\".",
+    "Check the offence description and amount shown before paying. Kerala is currently running its own One Time Challan Settlement Under Amnesty Scheme — a 50% concession on eligible challans generated on or before 31 March 2026, with a payment deadline of 31 January 2027 (court cases excluded) — see /challan-discount/ for the current, officially sourced terms before assuming it applies to your challan.",
+    "Select the pending challan and proceed to the integrated payment gateway to pay online (card, net banking or UPI).",
+    "Download and save the payment receipt immediately once the payment confirms; a payment made under the amnesty scheme is recorded as \"Paid under Amnesty Scheme\".",
+    "If a challan has already gone to court, pay instead through https://vcourts.gov.in/virtualcourt/ by selecting \"Kerala(Police Department)\" or \"Kerala(Transport Department)\" as appropriate, searching the case, and paying online — the page states that payments run through APIs shared by the High Courts and state finance departments, and that refunds and cancellations follow the rules of the respective High Court.",
+    "If a payment was deducted but the challan still shows pending on NextGen, do not pay again — use its \"Check Pending Transaction\" service first, then file a grievance at https://echallan.parivahan.nic.in/grievance if it stays unresolved.",
+    "Offences the Motor Vehicles Act does not allow to be compounded online (for example drunken driving under section 185) cannot be paid through either online route and must go through a court appearance instead.",
+    "Kerala Police have separately warned against fake payment links or third-party apps sent by WhatsApp or SMS claiming to collect the amnesty-scheme payment — pay only through the portals listed here."
+  ],
+  "sms_app_methods": [
+    "mParivahan — the official MoRTH/NIC citizen app, which carries challan history linked to a vehicle's RC/DL and links through to online payment. The app's own web page (mparivahan.parivahan.gov.in) could not be independently re-confirmed today as part of the same wider outage, but the app itself is unaffected by a web-page outage.",
+    "No Kerala-specific SMS short code or state challan-enquiry SMS service could be confirmed on keralapolice.gov.in as of this check — the page's own \"ഇ- ചലാൻ\" (e-challan) link goes directly to the NextGen portal rather than to any SMS-based service. Treat any SMS number named only on third-party or aggregator sites as unverified."
+  ],
+  "court_challan_process": "Kerala traffic challans sent to court can be handled online: on https://vcourts.gov.in/virtualcourt/ the \"Select Department\" dropdown carries two Kerala entries — \"Kerala(Police Department)\" and \"Kerala(Transport Department)\" — both confirmed present on today's check, reflecting that Kerala's challans are issued by either the Kerala Police or the Motor Vehicles Department depending on the offence. Pick the entry matching the issuing authority named on your challan or summons, then search using whichever identifier tab is offered (Mobile Number, CNR Number, Party Name or Challan/Vehicle No.), each protected by a captcha. The Virtual Courts site states that payments run through APIs shared by the High Courts and state finance departments, and that for payment problems a user should contact the relevant Subordinate Court, High Court, or the state's Finance and Treasury Department, with refunds and cancellations following the rules of the respective High Court. No Kerala-specific compounding notification (which offences the traffic police or MVD may settle on the spot versus which must go to court) could be found published and readable on an official Kerala government domain as of this check — mvd.kerala.gov.in, which would normally publish one, failed to connect today. Treat drunken driving under section 185 of the Motor Vehicles Act as the clear example of an offence that cannot be compounded and must go before a Judicial Magistrate in person; for any other offence, confirm on your own challan or summons whether it has been sent to court. Long-pending compoundable challans are also cleared through periodic National Lok Adalat sittings — the next national sitting is scheduled for 13 March 2027 per data/lok-adalat.json (confirm your local Kerala State Legal Services Authority sitting date separately, as district sittings can differ from the national calendar). This is general information, not legal advice. For your specific case, consult an advocate.",
+  "payment_methods": [
+    "Online on the NextGen eChallan portal (echallan.parivahan.nic.in) through its integrated payment gateway, for challans not yet sent to court",
+    "Online through the Virtual Courts portal (vcourts.gov.in), via the Kerala(Police Department) or Kerala(Transport Department) search, for challans already sent to court",
+    "Through the mParivahan app, the official MoRTH/NIC citizen app that carries challan history and payment",
+    "In person, before the issuing traffic police unit, an RTO/MVD office, or a Judicial Magistrate's court, for offences the Motor Vehicles Act does not allow to be compounded online"
+  ],
+  "contacts": [
+    {
+      "label": "National police / traffic emergency helpline",
+      "value": "112"
+    }
+  ],
+  "quirks": [
+    "Kerala's own dedicated check/pay portals — mvd.kerala.gov.in, echallan.keralapolice.gov.in and payment.keralapolice.gov.in — all failed to connect on today's check, part of a wider outage affecting several state transport/police sites since 14 September 2026. This has not affected the national NextGen eChallan portal (echallan.parivahan.nic.in) or the Virtual Courts portal (vcourts.gov.in), both of which loaded successfully today and together cover both pre-court and court-stage Kerala challans. Kerala Police's own homepage, also confirmed live today, links its own e-challan service directly to the NextGen portal, corroborating it as the genuine official route rather than a fallback of our own choosing.",
+    "Kerala is confirmed as a live state on the NextGen eChallan portal's own public enforcement dashboard (echallan.parivahan.nic.in/echallanreport/), checked today via its state-wise filter: 4.96 crore total challans, 2.09 crore pending, ₹1,597.65 crore pending amount and a 42.1% pending rate — real, non-zero figures, not an empty result.",
+    "Kerala appears on vcourts.gov.in's Virtual Courts department dropdown as TWO separate entries — \"Kerala(Police Department)\" and \"Kerala(Transport Department)\" — confirmed present today, unlike states with a single combined \"Traffic Department\" entry. Pick the one matching who issued your challan.",
+    "Unlike most other states, Kerala is currently running a LIVE discount: the One Time Challan Settlement Under Amnesty Scheme offers 50% off eligible challans generated on or before 31 March 2026, with a payment deadline of 31 January 2027 (court cases excluded). This is tracked in full, with its own official and press sourcing and re-verification history, on /challan-discount/ — confirm the exact amount shown against your own challan before paying rather than assuming it applies automatically.",
+    "No Kerala-specific traffic fine schedule or compounding notification could be found published and readable on an official .gov.in/.kerala.gov.in domain as of this check (mvd.kerala.gov.in, which would normally publish one, failed to connect today). Treat the central Motor Vehicles Act amounts as the applicable figures unless your own e-challan or court notice states otherwise."
+  ],
+  "faqs": [
+    {
+      "q": "Which website actually works to check or pay a Kerala e-challan right now?",
+      "a": "Kerala's own mvd.kerala.gov.in, echallan.keralapolice.gov.in and payment.keralapolice.gov.in all failed to connect on today's check. Use the NextGen eChallan portal instead at echallan.parivahan.nic.in/challan — confirmed live today, and its own dashboard shows Kerala's real enforcement figures (4.96 crore total challans, 2.09 crore pending). Kerala Police's own homepage, also live today, links its e-challan service to this same NextGen portal, so this is the genuine official route, not a workaround."
+    },
+    {
+      "q": "Can I check or pay a Kerala court-referred traffic challan online?",
+      "a": "Yes — Kerala is listed on the national Virtual Courts portal (vcourts.gov.in/virtualcourt/) under two entries, \"Kerala(Police Department)\" and \"Kerala(Transport Department)\", both confirmed present today. Pick the one matching the authority that issued your challan, search by Mobile Number, CNR Number, Party Name or Challan/Vehicle No., then pay online through the integrated payment flow."
+    },
+    {
+      "q": "Is there a discount on pending Kerala traffic challans?",
+      "a": "Yes — Kerala's One Time Challan Settlement Under Amnesty Scheme currently offers 50% off eligible challans generated on or before 31 March 2026, with payments due by 31 January 2027 (challans already in court are excluded). See /challan-discount/ for the current, officially sourced terms before paying, and beware of fake payment links sent by WhatsApp or SMS — Kerala Police have warned about these specifically."
+    },
+    {
+      "q": "Can I still use mvd.kerala.gov.in or echallan.keralapolice.gov.in to check or pay my Kerala challan?",
+      "a": "Not today — both failed to connect on this check, part of a wider outage affecting several state transport/police sites since 14 September 2026. Use the NextGen eChallan portal for pre-court challans or the Virtual Courts portal for court-referred ones until the state sites recover."
+    }
+  ],
+  "fine_overrides": {},
+  "sources": [
+    "https://echallan.parivahan.nic.in/challan",
+    "https://echallan.parivahan.nic.in/challan/challan-services",
+    "https://echallan.parivahan.nic.in/grievance",
+    "https://echallan.parivahan.nic.in/echallanreport/",
+    "https://vcourts.gov.in/virtualcourt/",
+    "https://keralapolice.gov.in"
+  ],
+  "last_verified": "2026-12-28"
+}

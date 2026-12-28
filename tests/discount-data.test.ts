@@ -287,14 +287,17 @@ describe('loaders on the seeded repo data', () => {
       }
     }
   });
-  it('loadLokAdalat parses the seeded file with all four 2026 sittings plus the next scheduled one', () => {
+  it('loadLokAdalat parses the seeded file with all four 2026 sittings plus the published 2027 calendar', () => {
     const la = loadLokAdalat();
     expect(la.national_sittings.map((s) => s.date)).toEqual([
       '2026-03-14',
       '2026-05-09',
       '2026-09-12',
       '2026-12-12',
-      '2027-01-09'
+      '2027-03-13',
+      '2027-05-08',
+      '2027-09-11',
+      '2027-12-11'
     ]);
   });
   it('loadRtoFiles tolerates a missing rto dir and loads the real one', () => {
