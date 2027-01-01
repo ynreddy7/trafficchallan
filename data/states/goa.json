@@ -86,7 +86,8 @@
     "Goa is NOT listed on the national Virtual Courts portal (vcourts.gov.in/virtualcourt/) as of today's check, unlike many other states — a Goa challan sent to court has to be pursued through the named Magistrate's court in person, not through that online route.",
     "Goa Transport Department's own published \"Fine - Traffic Offences\" / \"Fine - Motor Vehicle Offences\" tables are readable today but show penalty levels (for example ₹500 under section 177, ₹2,000 for driving without a licence under section 181) that predate the enhanced fines the amended Motor Vehicles Act has carried since September 2019 — treat that table as outdated and rely instead on the amount shown on your own e-challan or on the eChallan portal.",
     "No challan discount, amnesty or one-time settlement scheme could be confirmed for Goa as of this check — unlike Bihar and Kerala, which are currently running their own schemes. See /challan-discount/ for the current, officially sourced status of every state before expecting one.",
-    "No Goa-specific deviation from the national 2026 Lok Adalat sitting dates was found on any official source as of this check (most recently 12 December 2026) — see /challan-discount/ for the current tracker."
+    "No Goa-specific deviation from the national 2026 Lok Adalat sitting dates was found on any official source as of this check (most recently 12 December 2026) — see /challan-discount/ for the current tracker.",
+    "Monthly re-verification on 1 January 2027: goatransport.gov.in reloaded fine and its 'Know Your Challan Details' and 'Online Payment of Challans' links under Online Services both still point to https://echallan.parivahan.gov.in/index/accused-challan, unchanged. vcourts.gov.in reloaded fine today and its department dropdown (31 entries, read in full) still does not include Goa, confirming the no-Virtual-Court finding unchanged. echallan.parivahan.nic.in/challan is reachable (200). echallan.parivahan.gov.in itself again returned HTTP 503, continuing the outage first recorded in September 2026, so the legacy portal route Goa's own Transport Department links to still could not be confirmed working end-to-end. Because this page's own distinctive sources (goatransport.gov.in and the Virtual Courts absence) were reconfirmed live today, last_verified is bumped to 2027-01-01; re-attempt echallan.parivahan.gov.in next cycle."
   ],
   "faqs": [
     {
@@ -124,5 +125,5 @@
     "https://vcourts.gov.in/virtualcourt/",
     "https://mparivahan.parivahan.gov.in"
   ],
-  "last_verified": "2026-12-16"
+  "last_verified": "2027-01-01"
 }

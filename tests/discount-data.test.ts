@@ -277,7 +277,7 @@ describe('loaders on the seeded repo data', () => {
     expect(bySlug.get('bihar')?.status).toBe('live');
     expect(bySlug.get('karnataka')?.status).toBe('closed');
     expect(bySlug.get('kerala')?.status).toBe('live');
-    expect(bySlug.get('maharashtra')?.status).toBe('proposal');
+    expect(bySlug.get('maharashtra')?.status).toBe('live');
     expect(bySlug.get('telangana')?.status).toBe('none');
   });
   it('no non-live/announced/closed scheme carries percentages (honesty rule)', () => {

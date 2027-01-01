@@ -4,7 +4,7 @@ description: >-
   How to file a wrong challan complaint on India's e-challan grievance ticket
   system, contest it in Virtual Court, and what evidence to keep.
 target_keyword: wrong challan complaint
-last_verified: '2026-10-02'
+last_verified: '2027-01-01'
 sources:
   - 'https://echallan.parivahan.gov.in/gsticket/'
   - 'https://echallan.parivahan.gov.in/index/grievance'
@@ -143,7 +143,7 @@ If the mobile number on the challan is not yours, Virtual Courts accepts verific
 
 ## Does paying the challan first kill my complaint?
 
-Largely, yes — know that before you click Pay. Compounding is a disposal, not a deposit: Kolkata Traffic Police explain that the fee is non-refundable because the case is closed on the spot under section 200 of the Motor Vehicles Act, whereas a sum taken as cash bail can be refunded or adjusted by court order if you appear. Delhi Traffic Police put it bluntly: "Pay-up: Pay the compounding amount against a receipt or Contest: Surrender a document (like driving license) against a challan receipt and attend the court on a given date."
+Largely, yes — know that before you click Pay. Compounding is a disposal, not a deposit: Kolkata Traffic Police explain that the fee is non-refundable because the case is closed on the spot under section 200 of the Motor Vehicles Act, whereas a sum taken as cash bail can be refunded or adjusted by court order if you appear. Delhi Traffic Police's FAQ now puts the same choice more plainly: "You can pay on the spot (in case of compoundable offenses) using cash or digital payment methods. Or contest it in court."
 
 The one thing you must not do is pay twice. A court-forwarded challan often remains payable on the portal, which warns you to settle it in one venue only — "Double Payment Done" is a standing grievance category because this happens constantly.
 
